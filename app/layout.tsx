@@ -1,9 +1,20 @@
 import type { Metadata } from "next";
+import { Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 
+const inter = Inter({
+  subsets: ["latin"],
+  variable: "--font-inter",
+});
+
+const jbMono = JetBrains_Mono({
+  subsets: ["latin"],
+  variable: "--font-jbmono",
+});
+
 export const metadata: Metadata = {
-  title: "Jordhyrp.dev — Web developer",
+  title: "Jordhy Rifky Pratama — Web Developer",
   description:
     "Portfolio pribadi Jordhy Rifky Pratama, Web developer yang sedang mencari kesempatan internship.",
   keywords: ["frontend developer", "portfolio", "internship", "react", "nextjs", "laravel"],
@@ -16,56 +27,38 @@ export const metadata: Metadata = {
   },
 };
 
+const themeScript = `
+  (function () {
+    try {
+      var stored = localStorage.getItem("theme");
+      var dark = stored
+        ? stored === "dark"
+        : window.matchMedia("(prefers-color-scheme: dark)").matches;
+      if (dark) document.documentElement.classList.add("dark");
+    } catch (e) {}
+  })();
+`;
+
 export default function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
   return (
-    <html lang="id" suppressHydrationWarning>
+    <html
+      lang="id"
+      suppressHydrationWarning
+      className={`${inter.variable} ${jbMono.variable}`}
+    >
       <head>
-        {/* Preconnect Google Fonts untuk Press Start 2P, VT323, Nunito */}
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
-      <body>
-        {/* Sky ambient glow */}
-        <div className="blob blob-1" aria-hidden="true" />
-        <div className="blob blob-2" aria-hidden="true" />
-
-        {/* Pixel decoration — top grass strip */}
-        <div
-          aria-hidden="true"
-          style={{
-            position: "fixed",
-            top: 0,
-            left: 0,
-            right: 0,
-            height: "3px",
-            background:
-              "repeating-linear-gradient(90deg, #c17f24 0px, #c17f24 12px, #3a8a4a 12px, #3a8a4a 24px, #2e7ab0 24px, #2e7ab0 36px, #c0522a 36px, #c0522a 48px)",
-            zIndex: 10000,
-          }}
-        />
-
+      <body
+        className="bg-bg text-text font-sans antialiased"
+        suppressHydrationWarning
+      >
         <Navbar />
-
         <main>{children}</main>
-
-        {/* Pixel decoration — bottom dirt strip */}
-        <div
-          aria-hidden="true"
-          style={{
-            position: "fixed",
-            bottom: 0,
-            left: 0,
-            right: 0,
-            height: "3px",
-            background:
-              "repeating-linear-gradient(90deg, #a0845a 0px, #a0845a 10px, #c8b89a 10px, #c8b89a 20px)",
-            zIndex: 10000,
-          }}
-        />
       </body>
     </html>
   );

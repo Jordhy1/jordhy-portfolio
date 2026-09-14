@@ -1,32 +1,13 @@
 "use client";
 
 import Hero from "@/components/Hero";
-import About from "@/components/About";
 import Projects from "@/components/Projects";
+import About from "@/components/About";
 import Contact from "@/components/Contact";
 import { useEffect } from "react";
 
 export default function Home() {
-
-  // Cursor glow
-  useEffect(() => {
-    const glow = document.createElement("div");
-    glow.classList.add("cursor-glow");
-    document.body.appendChild(glow);
-
-    const handleMove = (e: MouseEvent) => {
-      glow.style.left = `${e.clientX}px`;
-      glow.style.top = `${e.clientY}px`;
-    };
-
-    window.addEventListener("mousemove", handleMove);
-    return () => {
-      window.removeEventListener("mousemove", handleMove);
-      document.body.removeChild(glow);
-    };
-  }, []);
-
-  // Fade-up & skill bar observer
+  // Scroll reveal observer
   useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) => {
@@ -34,9 +15,6 @@ export default function Home() {
           if (entry.isIntersecting) {
             setTimeout(() => {
               entry.target.classList.add("visible");
-              entry.target
-                .querySelectorAll<HTMLElement>(".skill-fill")
-                .forEach((bar) => bar.classList.add("animated"));
             }, i * 80);
             observer.unobserve(entry.target);
           }
@@ -52,53 +30,22 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <div className="section-divider" />
-      <About />
-      <div className="section-divider" />
       <Projects />
-      <div className="section-divider" />
+      <About />
       <Contact />
-      <div className="section-divider" />
 
-      {/* Footer — GT style */}
-      <footer
-        style={{
-          maxWidth: "900px",
-          margin: "0 auto",
-          padding: "2rem 2.5rem",
-          display: "flex",
-          justifyContent: "space-between",
-          alignItems: "center",
-        }}
-      >
-        <span
-          style={{
-            fontFamily: "'VT323', monospace",
-            fontSize: "1rem",
-            color: "var(--muted)",
-            display: "flex",
-            alignItems: "center",
-            gap: "0.5rem",
-          }}
-        >
-          <span style={{ color: "var(--accent)" }}>◆</span>
-          Jordhy Rifky Pratama
-          <span style={{ color: "var(--accent)" }}>◆</span>
-        </span>
-
-        <span
-          style={{
-            fontFamily: "'Press Start 2P', monospace",
-            fontSize: "0.4rem",
-            color: "var(--border)",
-          }}
-        >
-          {new Date().getFullYear()} — built with Next.js
-        </span>
+      {/* Footer */}
+      <footer className="border-t border-border">
+        <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-3 px-6 py-8 sm:flex-row">
+          <p className="font-mono text-sm text-muted">
+            jordhy<span className="text-accent">.dev</span>
+          </p>
+          <p className="text-xs text-muted">
+            © {new Date().getFullYear()} Jordhy Rifky Pratama — Built with
+            Next.js &amp; Tailwind CSS
+          </p>
+        </div>
       </footer>
-
-      {/* Bottom padding biar konten ga ketutup strip bawah */}
-      <div style={{ height: "8px" }} />
     </>
   );
 }

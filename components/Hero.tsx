@@ -1,289 +1,211 @@
-"use client";
+import { ArrowDown, Mail } from "lucide-react";
+import {
+  FaReact,
+  FaNodeJs,
+  FaGithub,
+  FaFigma,
+} from "react-icons/fa";
+import {
+  SiNextdotjs,
+  SiTypescript,
+  SiJavascript,
+  SiTailwindcss,
+  SiLaravel,
+  SiPhp,
+  SiMysql,
+  SiPrisma,
+  SiSupabase,
+  SiVercel,
+  SiGit,
+} from "react-icons/si";
+import { GithubIcon, InstagramIcon, LinkedinIcon } from "./icons";
+
+const socials = [
+  {
+    label: "GitHub",
+    href: "https://github.com/hitam12-aw",
+    icon: GithubIcon,
+  },
+  {
+    label: "LinkedIn",
+    href: "https://www.linkedin.com/in/jordhy-rifky-pratama-858745380/",
+    icon: LinkedinIcon,
+  },
+  {
+    label: "Instagram",
+    href: "https://www.instagram.com/jordhy_0",
+    icon: InstagramIcon,
+  },
+  {
+    label: "Email",
+    href: "mailto:jordhyrifkypratama17@gmail.com",
+    icon: Mail,
+  },
+];
+
+// themeAware = icon uses currentColor so it adapts to light/dark
+const iconConfigs = [
+  { Icon: SiNextdotjs, themeAware: true },
+  { Icon: FaReact, color: "#61DAFB" },
+  { Icon: SiTypescript, color: "#3178C6" },
+  { Icon: SiJavascript, color: "#F7DF1E" },
+  { Icon: SiTailwindcss, color: "#06B6D4" },
+  { Icon: SiLaravel, color: "#FF2D20" },
+  { Icon: SiPhp, color: "#777BB4" },
+  { Icon: SiMysql, color: "#4479A1" },
+  { Icon: SiPrisma, themeAware: true },
+  { Icon: SiSupabase, color: "#3FCF8E" },
+  { Icon: SiVercel, themeAware: true },
+  { Icon: SiGit, color: "#F05032" },
+  { Icon: FaGithub, themeAware: true },
+  { Icon: FaFigma, color: "#F24E1E" },
+  { Icon: FaNodeJs, color: "#339933" },
+];
+
+const ORBIT_COUNT = 3;
+const ORBIT_GAP = 8; // rem between orbits
+const iconsPerOrbit = Math.ceil(iconConfigs.length / ORBIT_COUNT);
 
 export default function Hero() {
   return (
-    <section style={styles.section} className="hero">
-      <div style={styles.inner}>
-
-        {/* GT world notification banner */}
-        <div style={styles.worldNotif}>
-          <span style={styles.notifIcon}>🌍</span>
-          <span style={styles.notifText}>WORLD: PORTFOLIO — PUBLIC</span>
-          <span style={styles.notifSep}>|</span>
-          <span style={styles.notifSub}>Welcome, Visitor!</span>
-        </div>
-
-        {/* Status badge */}
-        <div style={styles.statusBadge}>
-          <span style={styles.statusDot} />
-          <span style={styles.statusText}>Available for Internship — 2026</span>
-        </div>
-
-        {/* Tag line */}
-        <div style={styles.heroTag}>
-          <span style={styles.heroTagLine} />
-          <span style={styles.heroTagText}>// Web Developer</span>
-        </div>
-
-        {/* Main heading */}
-        <h1 style={styles.heading}>
-          <span style={styles.headingSmall}>Hi, I&apos;m</span>
-          <br />
-          <span style={styles.nameHighlight}>Jordhy Rifky Pratama</span>
-          <span style={styles.cursor}>▌</span>
-        </h1>
-
-        {/* Description panel */}
-        <div style={styles.descPanel}>
-          <div style={styles.descPanelHeader}>
-            <span style={styles.descPanelLabel}>[ INFO ]</span>
+    <section className="mx-auto mt-24 max-w-6xl px-6">
+      <div className="relative flex min-h-[32rem] items-stretch overflow-hidden rounded-3xl border border-border bg-surface">
+        {/* Left — intro */}
+        <div className="relative z-10 flex w-full flex-col justify-center p-8 sm:p-12 lg:w-1/2">
+          {/* Status badge */}
+          <div className="mb-6 inline-flex w-fit items-center gap-2 rounded-full border border-border bg-bg px-3 py-1.5">
+            <span className="relative flex h-2 w-2">
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-60" />
+              <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
+            </span>
+            <span className="font-mono text-xs text-muted">
+              Available for internship — 2026
+            </span>
           </div>
-          <p style={styles.desc}>
-            A 6th-semester Informatics student with a focus web development. 
-            Currently learning and building responsive interfaces
-            with <span style={styles.accentBlue}>React and Next.js</span> on
-            the frontend, and {" "}
-            <span style={styles.accentBlue}>Laravel and PHP</span> on the
-            backend — always with clean, maintainable code in mind.
+
+          <h1 className="text-4xl font-bold leading-[1.08] tracking-tight text-text sm:text-5xl">
+            Jordhy Rifky
+            <br />
+            Pratama<span className="text-accent">.</span>
+          </h1>
+
+          <p className="mt-4 font-mono text-sm text-accent sm:text-base">
+            web developer — frontend &amp; backend
           </p>
-        </div>
 
-        {/* CTA Buttons */}
-        <div style={styles.ctaRow}>
-          <a href="#projects" className="btn btn-primary">
-            ↓ View Projects
-          </a>
-          <a href="#contact" className="btn btn-outline">
-            ✉ Get In Touch
-          </a>
-        </div>
+          <p className="mt-5 max-w-md text-sm leading-relaxed text-muted sm:text-base">
+            6th-semester Informatics student building responsive interfaces
+            with{" "}
+            <span className="font-medium text-text">React &amp; Next.js</span>,
+            and{" "}
+            <span className="font-medium text-text">Laravel &amp; PHP</span> on
+            the backend — with clean, maintainable code in mind.
+          </p>
 
-        {/* Social Links */}
-        <div style={styles.socialRow}>
-          <span style={styles.socialLabel}>Find me on</span>
-          <div style={styles.socialLinks}>
+          {/* CTA */}
+          <div className="mt-8 flex flex-wrap items-center gap-3">
             <a
-              href="https://github.com/hitam12-aw"
-              target="_blank"
-              rel="noopener noreferrer"
-              style={styles.socialLink}
+              href="#projects"
+              className="inline-flex items-center gap-2 rounded-lg bg-accent px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-accent/25 transition-all hover:opacity-90 dark:text-black"
             >
-              GitHub
+              View Projects
+              <ArrowDown className="h-4 w-4" />
             </a>
-            <span style={styles.socialSep}>·</span>
             <a
-              href="https://www.linkedin.com/in/jordhy-rifky-pratama-858745380/"
-              target="_blank"
-              rel="noopener noreferrer"
-              style={styles.socialLink}
+              href="#contact"
+              className="inline-flex items-center gap-2 rounded-lg border border-border2 px-5 py-2.5 text-sm font-semibold text-text transition-colors hover:border-accent hover:text-accent"
             >
-              LinkedIn
+              Get in Touch
             </a>
-            <span style={styles.socialSep}>·</span>
-            <a
-              href="https://www.instagram.com/jordhy_0"
-              target="_blank"
-              rel="noopener noreferrer"
-              style={styles.socialLink}
-            >
-              Instagram
-            </a>
+          </div>
+
+          {/* Socials */}
+          <div className="mt-8 flex items-center gap-1">
+            {socials.map(({ label, href, icon: Icon }) => (
+              <a
+                key={label}
+                href={href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={label}
+                className="flex h-10 w-10 items-center justify-center rounded-lg text-muted transition-colors hover:bg-surface2 hover:text-text"
+              >
+                <Icon className="h-5 w-5" />
+              </a>
+            ))}
           </div>
         </div>
 
+        {/* Right — orbit animation, cropped at card edge */}
+        <div
+          aria-hidden="true"
+          className="relative hidden w-1/2 lg:block"
+        >
+          <div className="absolute right-0 top-1/2 h-[46rem] w-[46rem] -translate-y-1/2 translate-x-[30%]">
+            {/* Center circle */}
+            <div className="absolute left-1/2 top-1/2 flex h-24 w-24 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-border bg-bg shadow-lg">
+              <FaReact className="h-12 w-12 text-accent" />
+            </div>
+
+            {/* Orbits */}
+            {[...Array(ORBIT_COUNT)].map((_, orbitIdx) => {
+              const size = `${12 + ORBIT_GAP * (orbitIdx + 1)}rem`;
+              const duration = 18 + orbitIdx * 8;
+              const angleStep = (2 * Math.PI) / iconsPerOrbit;
+
+              return (
+                <div
+                  key={orbitIdx}
+                  className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-dotted border-border2"
+                  style={{
+                    width: size,
+                    height: size,
+                    animationName: "orbit-spin",
+                    animationDuration: `${duration}s`,
+                    animationTimingFunction: "linear",
+                    animationIterationCount: "infinite",
+                  }}
+                >
+                  {iconConfigs
+                    .slice(
+                      orbitIdx * iconsPerOrbit,
+                      orbitIdx * iconsPerOrbit + iconsPerOrbit
+                    )
+                    .map((cfg, iconIdx) => {
+                      const angle = iconIdx * angleStep;
+                      const x = 50 + 50 * Math.cos(angle);
+                      const y = 50 + 50 * Math.sin(angle);
+
+                      return (
+                        <div
+                          key={iconIdx}
+                          className="absolute rounded-full border border-border bg-surface p-2 shadow-md"
+                          style={{
+                            left: `${x.toFixed(4)}%`,
+                            top: `${y.toFixed(4)}%`,
+                            translate: "-50% -50%",
+                            animationName: "orbit-spin",
+                            animationDuration: `${duration}s`,
+                            animationTimingFunction: "linear",
+                            animationIterationCount: "infinite",
+                            animationDirection: "reverse",
+                          }}
+                        >
+                          <cfg.Icon
+                            className={`h-6 w-6 ${cfg.themeAware ? "text-text" : ""}`}
+                            style={
+                              cfg.color ? { color: cfg.color } : undefined
+                            }
+                          />
+                        </div>
+                      );
+                    })}
+                </div>
+              );
+            })}
+          </div>
+        </div>
       </div>
     </section>
   );
 }
-
-const styles: Record<string, React.CSSProperties> = {
-  section: {
-    minHeight: "100vh",
-    display: "flex",
-    alignItems: "center",
-    padding: "6rem 2.5rem 4rem",
-    position: "relative",
-    zIndex: 1,
-    maxWidth: "900px",
-    margin: "0 auto",
-  },
-  inner: {
-    width: "100%",
-    display: "flex",
-    flexDirection: "column",
-    gap: "1.25rem",
-  },
-
-  /* World notif banner */
-  worldNotif: {
-    display: "inline-flex",
-    alignItems: "center",
-    gap: "0.6rem",
-    background: "rgba(78,203,113,0.08)",
-    border: "1px solid rgba(78,203,113,0.25)",
-    boxShadow: "2px 2px 0px rgba(0,0,0,0.06)",
-    padding: "0.4rem 0.85rem",
-    width: "fit-content",
-  },
-  notifIcon: {
-    fontSize: "0.9rem",
-  },
-  notifText: {
-    fontFamily: "'Poppins', sans-serif",
-    fontSize: "0.7rem",
-    color: "#3a8a4a",
-    letterSpacing: "0.08em",
-  },
-  notifSep: {
-    fontFamily: "'JetBrains Mono', monospace",
-    fontSize: "1rem",
-    color: "var(--border)",
-  },
-  notifSub: {
-    fontFamily: "'JetBrains Mono', monospace",
-    fontSize: "0.85rem",
-    color: "var(--muted)",
-  },
-
-  /* Status badge */
-  statusBadge: {
-    display: "inline-flex",
-    alignItems: "center",
-    gap: "0.6rem",
-    padding: "0.4rem 0.9rem",
-    background: "rgba(193,127,36,0.07)",
-    border: "1px solid rgba(193,127,36,0.25)",
-    boxShadow: "2px 2px 0px rgba(0,0,0,0.06)",
-    width: "fit-content",
-  },
-  statusDot: {
-    width: "8px",
-    height: "8px",
-    background: "var(--accent)",
-    display: "inline-block",
-    animation: "pulse 2s infinite",
-    flexShrink: 0,
-  },
-  statusText: {
-    fontFamily: "'Poppins', sans-serif",
-    fontSize: "0.72rem",
-    color: "var(--accent)",
-    letterSpacing: "0.05em",
-  },
-
-  /* Hero tag */
-  heroTag: {
-    display: "flex",
-    alignItems: "center",
-    gap: "0.75rem",
-  },
-  heroTagLine: {
-    display: "inline-block",
-    width: "32px",
-    height: "3px",
-    background: "var(--accent)",
-    flexShrink: 0,
-  },
-  heroTagText: {
-    fontFamily: "'JetBrains Mono', monospace",
-    fontSize: "0.85rem",
-    color: "var(--accent)",
-    letterSpacing: "0.15em",
-    textTransform: "uppercase",
-  },
-
-  /* Heading */
-  heading: {
-    lineHeight: 1.1,
-    marginBottom: "0.25rem",
-  },
-  headingSmall: {
-    fontFamily: "'JetBrains Mono', monospace",
-    fontSize: "clamp(1.5rem, 4vw, 2.5rem)",
-    color: "var(--muted)",
-    display: "block",
-    marginBottom: "0.25rem",
-  },
-  nameHighlight: {
-    fontFamily: "'Poppins', sans-serif",
-    fontSize: "clamp(1.8rem, 5vw, 3rem)",
-    fontWeight: 800,
-    color: "var(--accent)",
-    display: "inline",
-    letterSpacing: "-0.01em",
-  },
-  cursor: {
-    fontFamily: "'Poppins', sans-serif",
-    fontSize: "clamp(1.8rem, 5vw, 3rem)",
-    color: "var(--accent)",
-    animation: "pulse 1s steps(1) infinite",
-    display: "inline",
-  },
-
-  /* Description panel */
-  descPanel: {
-    background: "var(--surface)",
-    border: "1px solid var(--border)",
-    boxShadow: "3px 3px 0px rgba(0,0,0,0.06)",
-    padding: "1rem 1.25rem",
-    maxWidth: "560px",
-  },
-  descPanelHeader: {
-    borderBottom: "1px solid var(--border)",
-    paddingBottom: "0.4rem",
-    marginBottom: "0.6rem",
-  },
-  descPanelLabel: {
-    fontFamily: "'JetBrains Mono', monospace",
-    fontSize: "0.65rem",
-    color: "var(--accent)",
-  },
-  desc: {
-    fontFamily: "'Poppins', sans-serif",
-    fontSize: "0.88rem",
-    color: "var(--muted)",
-    lineHeight: 1.8,
-  },
-  accentBlue: {
-    color: "var(--accent3)",
-    fontWeight: 600,
-  },
-
-  /* CTA row */
-  ctaRow: {
-    display: "flex",
-    gap: "1rem",
-    flexWrap: "wrap",
-    marginTop: "0.25rem",
-  },
-
-  /* Social row */
-  socialRow: {
-    display: "flex",
-    alignItems: "center",
-    gap: "0.75rem",
-  },
-  socialLabel: {
-    fontFamily: "'JetBrains Mono', monospace",
-    fontSize: "0.7rem",
-    color: "var(--muted)",
-  },
-  socialLinks: {
-    display: "flex",
-    alignItems: "center",
-    gap: "0.5rem",
-  },
-  socialLink: {
-    fontFamily: "'JetBrains Mono', monospace",
-    fontSize: "0.7rem",
-    color: "var(--accent)",
-    textDecoration: "none",
-    borderBottom: "1px solid var(--border)",
-    paddingBottom: "1px",
-    transition: "border-color 0.2s ease, color 0.2s ease",
-  },
-  socialSep: {
-    color: "var(--border2)",
-    fontSize: "0.8rem",
-  },
-};

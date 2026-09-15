@@ -16,14 +16,14 @@ const projects: Project[] = [
     title: "Sistem Pengaduan Masyarakat Desa Lajer",
     desc: "Web application untuk memudahkan warga Desa Lajer menyampaikan keluhan, aspirasi, dan masukan kepada perangkat desa secara online.",
     tags: ["Laravel", "Tailwind CSS", "Laravel Breeze", "MySQL"],
-    github: "https://github.com/hitam12-aw/pengaduan-desa-lajer",
+    github: "https://github.com/Jordhy1/pengaduan-desa-lajer",
   },
   {
     type: "Web App",
     title: "Sistem Absensi Organisasi",
     desc: "Aplikasi absensi berbasis QR Code untuk organisasi mahasiswa. Mendukung multi-organisasi dengan role Admin dan Anggota.",
     tags: ["Next.js", "TypeScript", "Prisma", "MySQL", "NextAuth"],
-    github: "https://github.com/hitam12-aw/absensi-organisasi",
+    github: "https://github.com/Jordhy1/absensi-organisasi",
   },
   {
     type: "Dashboard",
@@ -31,7 +31,7 @@ const projects: Project[] = [
     desc: "Aplikasi berbasis web untuk monitoring dan penyampaian informasi kondisi banjir secara cepat dan efisien.",
     tags: ["Next.js", "React", "Supabase", "Tailwind CSS", "Vercel"],
     demo: "https://sistem-peringtan-dini-banjir.vercel.app/",
-    github: "https://github.com/hitam12-aw/Sistem-peringtan-dini-banjir",
+    github: "https://github.com/Jordhy1/Sistem-peringtan-dini-banjir",
   },
 ];
 
@@ -53,7 +53,7 @@ export default function Projects() {
 
         {/* GitHub CTA card */}
         <a
-          href="https://github.com/hitam12-aw"
+          href="https://github.com/Jordhy1"
           target="_blank"
           rel="noopener noreferrer"
           className="fade-up group flex flex-col items-center justify-center gap-3 rounded-xl border border-dashed border-border2 p-8 text-center transition-all hover:-translate-y-1 hover:border-accent hover:shadow-xl hover:shadow-black/5 dark:hover:shadow-black/30"
@@ -64,7 +64,7 @@ export default function Projects() {
             More repositories, experiments, and ongoing projects.
           </p>
           <span className="inline-flex items-center gap-1 font-mono text-xs text-accent">
-            github.com/hitam12-aw
+            github.com/Jordhy1
             <ArrowUpRight className="h-3.5 w-3.5" />
           </span>
         </a>

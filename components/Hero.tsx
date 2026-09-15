@@ -23,7 +23,7 @@ import { GithubIcon, InstagramIcon, LinkedinIcon } from "./icons";
 const socials = [
   {
     label: "GitHub",
-    href: "https://github.com/hitam12-aw",
+    href: "https://github.com/Jordhy1",
     icon: GithubIcon,
   },
   {

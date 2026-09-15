@@ -7,7 +7,10 @@ export default function ThemeToggle() {
   const [dark, setDark] = useState<boolean | null>(null);
 
   useEffect(() => {
-    setDark(document.documentElement.classList.contains("dark"));
+    const frame = window.requestAnimationFrame(() => {
+      setDark(document.documentElement.classList.contains("dark"));
+    });
+    return () => window.cancelAnimationFrame(frame);
   }, []);
 
   const toggle = () => {
@@ -20,7 +23,8 @@ export default function ThemeToggle() {
   return (
     <button
       onClick={toggle}
-      aria-label="Toggle theme"
+      aria-label={dark ? "Switch to light theme" : "Switch to dark theme"}
+      title={dark ? "Switch to light theme" : "Switch to dark theme"}
       className="flex h-9 w-9 items-center justify-center rounded-lg border border-border text-muted transition-colors hover:border-border2 hover:text-text"
     >
       {dark === null ? (

@@ -4,8 +4,8 @@ import { GithubIcon, InstagramIcon, WhatsappIcon } from "./icons";
 const socialLinks = [
   {
     name: "GitHub",
-    handle: "hitam12-aw",
-    url: "https://github.com/hitam12-aw",
+    handle: "Jordhy1",
+    url: "https://github.com/Jordhy1",
     icon: GithubIcon,
   },
   {

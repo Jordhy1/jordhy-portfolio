@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
+import Link from "next/link";
 import ThemeToggle from "./ThemeToggle";
 
 const navLinks = [
@@ -15,11 +16,14 @@ export default function Navbar() {
   const [activeSection, setActiveSection] = useState<string>("");
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [scrollProgress, setScrollProgress] = useState(0);
 
   useEffect(() => {
     const sectionIds = ["projects", "about", "contact"];
     const handleScroll = () => {
       setScrolled(window.scrollY > 20);
+      const scrollableHeight = document.documentElement.scrollHeight - window.innerHeight;
+      setScrollProgress(scrollableHeight > 0 ? (window.scrollY / scrollableHeight) * 100 : 0);
       let current = "";
       sectionIds.forEach((id) => {
         const section = document.getElementById(id);
@@ -29,8 +33,17 @@ export default function Navbar() {
       });
       setActiveSection(current);
     };
+    handleScroll();
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
+  useEffect(() => {
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setMenuOpen(false);
+    };
+    document.addEventListener("keydown", closeOnEscape);
+    return () => document.removeEventListener("keydown", closeOnEscape);
   }, []);
 
   return (
@@ -41,14 +54,20 @@ export default function Navbar() {
           : "border-transparent bg-transparent"
       }`}
     >
+      <div
+        aria-hidden="true"
+        className="absolute inset-x-0 top-0 h-0.5 origin-left bg-accent transition-transform duration-100"
+        style={{ transform: `scaleX(${scrollProgress / 100})` }}
+      />
       <nav className="mx-auto flex h-16 max-w-5xl items-center justify-between px-6">
         {/* Logo */}
-        <a
+        <Link
           href="/"
           className="font-mono text-sm font-bold tracking-tight text-text"
+          aria-label="Jordhy.dev home"
         >
           jordhy<span className="text-accent">.dev</span>
-        </a>
+        </Link>
 
         {/* Desktop menu */}
         <div className="hidden items-center gap-1 md:flex">
@@ -58,7 +77,7 @@ export default function Navbar() {
               const isActive = activeSection === sectionId;
               return (
                 <li key={link.href}>
-                  <a
+                  <Link
                     href={link.href}
                     className={`rounded-md px-3 py-2 text-sm transition-colors ${
                       isActive
@@ -67,7 +86,7 @@ export default function Navbar() {
                     }`}
                   >
                     {link.label}
-                  </a>
+                  </Link>
                 </li>
               );
             })}
@@ -82,7 +101,9 @@ export default function Navbar() {
           <ThemeToggle />
           <button
             onClick={() => setMenuOpen(!menuOpen)}
-            aria-label="Toggle menu"
+            aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
+            aria-expanded={menuOpen}
+            aria-controls="mobile-navigation"
             className="flex h-9 w-9 items-center justify-center rounded-lg border border-border text-muted transition-colors hover:text-text"
           >
             {menuOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
@@ -92,14 +113,14 @@ export default function Navbar() {
 
       {/* Mobile menu */}
       {menuOpen && (
-        <div className="border-t border-border bg-bg/95 backdrop-blur-md md:hidden">
+        <div id="mobile-navigation" className="border-t border-border bg-bg/95 backdrop-blur-md md:hidden">
           <ul className="mx-auto flex max-w-5xl flex-col px-6 py-4">
             {navLinks.map((link) => {
               const sectionId = link.href.replace("/#", "").replace("/", "");
               const isActive = activeSection === sectionId;
               return (
                 <li key={link.href}>
-                  <a
+                  <Link
                     href={link.href}
                     onClick={() => setMenuOpen(false)}
                     className={`block rounded-md px-3 py-3 text-sm transition-colors ${
@@ -109,7 +130,7 @@ export default function Navbar() {
                     }`}
                   >
                     {link.label}
-                  </a>
+                  </Link>
                 </li>
               );
             })}

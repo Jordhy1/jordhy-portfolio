@@ -35,9 +35,6 @@ export default function About() {
               sungguhan di ujungnya. Lima setengah bulan itu mengubah cara saya
               menulis kode lebih dari bertahun-tahun belajar sendiri.
             </p>
-            <p className="text-text">
-              [ISI — minat di luar programming: ditulis sendiri oleh Jordhy]
-            </p>
           </div>
         </Reveal>
 

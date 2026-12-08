@@ -38,7 +38,7 @@ export default function Contact() {
       <div className=" mb-12">
         <p className="text-sm font-semibold text-accent-readable">Bab 05 — Kontak</p>
         <h2 className="mt-2 text-3xl font-bold tracking-tight text-text sm:text-4xl">
-          Mari <span className="marker">berdiskusi</span>.
+          Mari berdiskusi.
         </h2>
       </div>
 

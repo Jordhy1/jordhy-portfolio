@@ -10,7 +10,7 @@ export default function Journey() {
           Bab 02 — Perjalanan magang
         </p>
         <h2 className="mt-3 max-w-2xl font-serif text-3xl font-semibold tracking-tight text-text sm:text-5xl">
-          23 minggu, lima fase, <span className="marker">satu rute</span>.
+          23 minggu, lima fase, satu rute.
         </h2>
         <p className="mt-4 max-w-xl text-sm leading-relaxed text-muted sm:text-base">
           Diringkas dari catatan bulanan yang memang saya tulis selama magang —

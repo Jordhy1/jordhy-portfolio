@@ -8,7 +8,7 @@ export default function About() {
           Bab 04 — Tentang saya
         </p>
         <h2 className="mt-3 max-w-2xl font-serif text-3xl font-semibold tracking-tight text-text sm:text-5xl">
-          Bermula dari <span className="marker">kalkulator profit game</span>.
+          Bermula dari kalkulator profit game.
         </h2>
       </Reveal>
 

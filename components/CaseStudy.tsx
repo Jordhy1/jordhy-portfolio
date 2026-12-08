@@ -196,7 +196,7 @@ export default function CaseStudy() {
           Bab 01 — Proyek selama magang
         </p>
         <h2 className="mt-3 max-w-2xl font-serif text-3xl font-semibold tracking-tight text-text sm:text-5xl">
-          Dua sistem production, <span className="marker">dua dunia berbeda</span>.
+          Dua sistem production, dua dunia berbeda.
         </h2>
         <p className="mt-4 max-w-xl text-sm leading-relaxed text-muted sm:text-base">
           Keduanya dibangun untuk dipakai orang sungguhan, bukan untuk portofolio.

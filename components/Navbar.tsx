@@ -65,7 +65,7 @@ export default function Navbar() {
         <Link
           href="/"
           className="font-mono text-sm font-bold tracking-tight text-text"
-          aria-label="Jordhy.dev home"
+          aria-label="Jordhy.dev, ke beranda"
         >
           jordhy<span className="text-accent-readable">.dev</span>
         </Link>
@@ -105,7 +105,7 @@ export default function Navbar() {
           <ThemeToggle />
           <button
             onClick={() => setMenuOpen(!menuOpen)}
-            aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
+            aria-label={menuOpen ? "Tutup menu navigasi" : "Buka menu navigasi"}
             aria-expanded={menuOpen}
             aria-controls="mobile-navigation"
             className="flex h-9 w-9 items-center justify-center rounded-lg border border-border text-muted transition-colors hover:text-text"

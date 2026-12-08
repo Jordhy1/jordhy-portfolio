@@ -23,8 +23,8 @@ export default function ThemeToggle() {
   return (
     <button
       onClick={toggle}
-      aria-label={dark ? "Switch to light theme" : "Switch to dark theme"}
-      title={dark ? "Switch to light theme" : "Switch to dark theme"}
+      aria-label={dark ? "Ganti ke tema terang" : "Ganti ke tema gelap"}
+      title={dark ? "Ganti ke tema terang" : "Ganti ke tema gelap"}
       className="flex h-9 w-9 items-center justify-center rounded-lg border border-border text-muted transition-colors hover:border-border2 hover:text-text"
     >
       {dark === null ? (

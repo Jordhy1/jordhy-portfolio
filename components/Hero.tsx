@@ -104,7 +104,7 @@ export default function Hero() {
             <div className="rounded-xl border border-border bg-surface p-2.5 shadow-sm">
               <div className="relative aspect-[4/5] overflow-hidden rounded-lg">
                 <Image
-                  src="/Jordhy PICT.png"
+                  src="/jordhy.webp"
                   alt="Foto formal Jordhy Rifky Pratama dengan setelan jas hitam"
                   fill
                   priority

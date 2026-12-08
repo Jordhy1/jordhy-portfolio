@@ -28,7 +28,7 @@ Konten yang belum final ditandai `[ISI — ...]` — cari marker itu sebelum dep
 
 | Aset | Sumber | Lisensi/hak |
 |---|---|---|
-| `public/Jordhy PICT.png` | Foto formal milik Jordhy Rifky Pratama | Hak pribadi |
+| `public/jordhy.webp` | Foto formal milik Jordhy Rifky Pratama | Hak pribadi |
 | `public/projects/chatxpress-login.png` | Screenshot environment MOCK dari sistem panduan pengguna ChatXpress yang dibuat sendiri — tidak memuat data pengguna/internal | Dipakai dengan batasan: hanya layar non-admin, data palsu |
 | Font Fraunces | Google Fonts (via next/font) | OFL |
 | Font Plus Jakarta Sans | Google Fonts (via next/font) | OFL — buatan Indonesia, juga dipakai di PsikoTest |

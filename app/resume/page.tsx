@@ -34,7 +34,7 @@ const education: Entry[] = [
   },
   {
     title: "SMA Negeri 1 Tukdana",
-    period: "2019 — 2022",
+    period: "2020 — 2023",
     location: "Indramayu, Jawa Barat",
     points: [
       "Membangun website kalkulator profit trading game Growtopia",

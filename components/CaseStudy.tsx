@@ -132,19 +132,19 @@ function Entry({ project, flip }: { project: CaseStudyType; flip: boolean }) {
           Peran — {project.role}
         </p>
 
-        {/* catatan kegagalan */}
-        <div className="mt-6 rounded-lg border border-border border-l-2 border-l-accent2 bg-surface p-4 sm:p-5">
-          <p className="font-mono text-xs uppercase tracking-wider text-accent2">
-            Catatan kegagalan
+        {/* alur pengguna */}
+        <div className="mt-6">
+          <p className="font-mono text-xs uppercase tracking-wider text-accent-readable">
+            Alur di dalamnya
           </p>
-          <p className="mt-2 text-sm font-semibold text-text">{project.failure.title}</p>
-          <p className="mt-2 text-sm leading-relaxed text-muted">{project.failure.story}</p>
-          <p className="mt-3 text-sm leading-relaxed text-text">
-            <span className="font-mono text-xs uppercase tracking-wider text-accent-readable">
-              Pelajaran —{" "}
-            </span>
-            {project.failure.lesson}
-          </p>
+          <ol className="mt-3 space-y-2">
+            {project.flow.map((step, i) => (
+              <li key={step} className="flex gap-3 text-sm leading-relaxed text-muted">
+                <span className="font-mono text-xs text-accent2">{String(i + 1).padStart(2, "0")}</span>
+                {step}
+              </li>
+            ))}
+          </ol>
         </div>
 
         {/* metrics */}

@@ -6,11 +6,7 @@ export type CaseStudy = {
   period: string;
   role: string;
   problem: string;
-  failure: {
-    title: string;
-    story: string;
-    lesson: string;
-  };
+  flow: string[];
   stack: string[];
   metrics: string[];
   visual: {
@@ -35,14 +31,14 @@ export const internshipProjects: CaseStudy[] = [
     period: "JUL — DES 2026",
     role: "Full-stack developer, end-to-end",
     problem:
-      "Perusahaan membutuhkan platform psikotes online yang bisa dipakai dua model sekaligus: peserta mandiri (B2C) yang membeli dan mengerjakan tes sendiri, dan peserta korporat (B2B) yang ujiannya diawasi proctor. Sistem harus menangani pembayaran, scoring empat instrumen psikologi, sampai laporan PDF — tanpa tim QA khusus.",
-    failure: {
-      title: "Implementasi salah karena berasumsi",
-      story:
-        "Di salah satu fitur inti, saya menulis logika berdasarkan asumsi tentang bagaimana aturannya bekerja — dan ternyata salah. Kesalahan ini baru ketahuan saat hasilnya diverifikasi terhadap referensi resmi. Saya harus mempelajari ulang dokumentasi metodenya, menulis ulang logika dari nol, lalu memvalidasi ulang seluruhnya.",
-      lesson:
-        "Aturan domain tidak bisa ditebak dari intuisi — harus diverifikasi ke sumber referensinya, dan harus ada test yang membuktikannya benar, bukan cuma membuktikannya jalan.",
-    },
+      "Tes psikologi konvensional itu merepotkan — harus datang ke lokasi, mengikuti jadwal kaku, dan menunggu lama hasilnya. Orang butuh psikotes online yang bisa dikerjakan dari mana saja, hasilnya cepat, dan tetap valid secara metode.",
+    flow: [
+      "Pengunjung datang ke landing — bisa langsung coba trial gratis 3 menit tanpa login",
+      "Pilih asesmen, lalu selesaikan pembayaran",
+      "Kerjakan tes di exam engine — timer berjalan, jawaban tersimpan otomatis, soal bisa ditandai",
+      "Hasil terskor dan laporan bisa dilihat sesuai tier — trial, gratis, atau berbayar",
+      "Untuk korporat: peserta dibuatkan akun oleh perusahaan dan ujiannya diawasi kamera",
+    ],
     stack: [
       "Next.js 16",
       "TypeScript",
@@ -79,14 +75,13 @@ export const internshipProjects: CaseStudy[] = [
     period: "AGU — DES 2026",
     role: "Mobile developer — Flutter, dari nol",
     problem:
-      "Tim layanan pelanggan membutuhkan satu kotak masuk bersama untuk banyak akun WhatsApp — beberapa agen membalas pesan dari perangkat masing-masing tanpa bentrok. Masalah pribadinya: saya dilempar ke proyek ini di minggu kedua Agustus tanpa pernah menulis satu baris Flutter pun sebelumnya.",
-    failure: {
-      title: "Berhasil di kantor, gagal di dunia nyata",
-      story:
-        "Ada fitur yang bekerja sempurna saat saya uji di koneksi kantor yang stabil — tapi ternyata gagal diam-diam dalam kondisi jaringan nyata yang tidak stabil. Tidak ada error, tidak ada indikasi apa pun di UI; masalahnya baru terasa saat aplikasi dipakai sungguhan.",
-      lesson:
-        "Sistem yang baik bukan soal berhasil dalam kondisi ideal — tapi bagaimana ia berperilaku dalam kondisi terburuknya. Sekarang saya selalu menguji dalam kondisi jaringan yang buruk, bukan cuma yang ideal.",
-    },
+      "Tim layanan pelanggan kewalahan saat pesan masuk dari banyak akun WhatsApp — pesan terlewat, tidak jelas siapa membalas apa. Mereka butuh satu kotak masuk bersama yang bisa dipakai banyak agen sekaligus tanpa bentrok. Masalah pribadinya: saya dilempar ke proyek ini di minggu kedua Agustus tanpa pernah menulis satu baris Flutter pun sebelumnya.",
+    flow: [
+      "Agen login, lalu memilih akun WhatsApp yang sedang dipegang",
+      "Masuk ke kotak masuk bersama — semua chat pelanggan ada di satu tempat",
+      "Membalas pesan secara real-time, termasuk pesan suara",
+      "Percakapan tersinkron di semua perangkat agen",
+    ],
     stack: ["Flutter", "Dart", "Riverpod", "WebSocket", "GO Router"],
     metrics: [
       "0 baris Flutter sebelumnya",

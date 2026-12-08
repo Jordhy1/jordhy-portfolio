@@ -1,49 +1,43 @@
-export type DiffFile = {
-  file: string;
-  context: string[];
-  removed: string[];
-  added: string[];
+export type SkillArea = {
+  area: string;
+  berangkat: string[];
+  tiba: string[];
 };
 
-export const skillDiff: DiffFile[] = [
+export const skillAreas: SkillArea[] = [
   {
-    file: "peran.md",
-    context: [],
-    removed: ["Backend-oriented — logika, database, API; frontend seadanya yang penting jalan"],
-    added: ["Fullstack developer — database, API, tampilan, test, sampai rilis"],
+    area: "Peran",
+    berangkat: ["Backend-oriented — logika, database, API; frontend seadanya yang penting jalan"],
+    tiba: ["Fullstack developer — database, API, tampilan, test, sampai rilis"],
   },
   {
-    file: "web.md",
-    context: ["React, Next.js, TypeScript"],
-    removed: ["Level project latihan — jalan di laptop sendiri sudah cukup"],
-    added: [
+    area: "Web",
+    berangkat: ["Level project latihan — jalan di laptop sendiri sudah cukup"],
+    tiba: [
       "Level production — keamanan, performance, dan patch kritikal framework",
       "UX lengkap: loading, error, empty state, navigasi keyboard",
     ],
   },
   {
-    file: "mobile.md",
-    context: [],
-    removed: ["Flutter: nol — belum pernah menulis satu baris pun"],
-    added: [
+    area: "Mobile",
+    berangkat: ["Flutter: nol — belum pernah menulis satu baris pun"],
+    tiba: [
       "Flutter production: Riverpod, sinkronisasi real-time, multi-akun",
       "Sampai rebrand produk dan panduan pengguna yang di-generate otomatis",
     ],
   },
   {
-    file: "pengujian.md",
-    context: [],
-    removed: ["Pengujian: coba manual di browser sendiri"],
-    added: [
+    area: "Pengujian",
+    berangkat: ["Coba manual di browser sendiri"],
+    tiba: [
       "E2E Playwright dan unit test — bug fix diawali test yang gagal",
       "Quality gate CI: lint, typecheck, test wajib hijau sebelum merge",
     ],
   },
   {
-    file: "cara-kerja.md",
-    context: ["Problem solving, belajar mandiri"],
-    removed: ["Terbiasa mengerjakan semuanya sendirian dari awal sampai akhir"],
-    added: [
+    area: "Cara kerja",
+    berangkat: ["Terbiasa mengerjakan semuanya sendirian dari awal sampai akhir"],
+    tiba: [
       "Laporan tertulis terstruktur — mingguan dan bulanan",
       "Dokumentasi yang dipakai orang lain: panduan pengguna, handover",
       "Menjelaskan keputusan teknis ke orang non-teknis",

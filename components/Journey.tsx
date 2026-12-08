@@ -67,8 +67,8 @@ export default function Journey() {
                       <p className="mt-3 text-sm leading-relaxed text-muted">{wp.story}</p>
                       <ul className="mt-4 space-y-2 border-t border-border pt-4">
                         {wp.highlights.map((h) => (
-                          <li key={h} className="flex gap-2.5 text-sm leading-relaxed text-muted">
-                            <span aria-hidden="true" className="mt-[0.45rem] h-1 w-1 shrink-0 rotate-45 bg-accent2" />
+                          <li key={h} className="text-sm leading-relaxed text-muted">
+                            <span aria-hidden="true" className="mr-2.5 inline-block h-1 w-1 rotate-45 bg-accent2 align-middle" />
                             {h}
                           </li>
                         ))}

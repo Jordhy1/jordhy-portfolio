@@ -72,8 +72,8 @@ function Timeline({ entries, label }: { entries: Entry[]; label: string }) {
                 </div>
                 <ul className="mt-5 space-y-2 border-t border-border pt-5">
                   {entry.points.map((point) => (
-                    <li key={point} className="flex items-start gap-2.5 text-sm leading-relaxed text-muted">
-                      <span className="mt-2 h-1 w-1 shrink-0 rotate-45 bg-accent2" />
+                    <li key={point} className="text-sm leading-relaxed text-muted">
+                      <span className="mr-2.5 inline-block h-1 w-1 rotate-45 bg-accent2 align-middle" />
                       {point}
                     </li>
                   ))}

@@ -1,0 +1,113 @@
+export type CaseStudy = {
+  slug: string;
+  teritori: string;
+  title: string;
+  tagline: string;
+  period: string;
+  role: string;
+  problem: string;
+  built: string[];
+  failure: {
+    title: string;
+    story: string;
+    lesson: string;
+  };
+  stack: string[];
+  metrics: string[];
+  visual: {
+    frame: "browser" | "phone";
+    src: string | null;
+    alt: string;
+    caption: string;
+  };
+};
+
+export const internshipProjects: CaseStudy[] = [
+  {
+    slug: "psikotest",
+    teritori: "Teritori 01 · Web",
+    title: "PsikoTest",
+    tagline: "Platform asesmen psikologi online — dari nol sampai production",
+    period: "JUL — DES 2026",
+    role: "Full-stack developer, end-to-end",
+    problem:
+      "Perusahaan membutuhkan platform psikotes online yang bisa dipakai dua model sekaligus: peserta mandiri (B2C) yang membeli dan mengerjakan tes sendiri, dan peserta korporat (B2B) yang ujiannya diawasi proctor. Sistem harus menangani pembayaran, scoring empat instrumen psikologi, sampai laporan PDF — tanpa tim QA khusus.",
+    built: [
+      "Exam engine: autosave jawaban, timer, flagging soal, navigasi keyboard",
+      "Scoring 4 instrumen: DISC, MBTI, PAPI Kostick, CFIT",
+      "Laporan PDF otomatis dengan tiering hasil (trial/gratis/berbayar)",
+      "Payment gateway Duitku, kode redeem, voucher",
+      "Integrasi WhatsApp untuk OTP, invoice, dan pengingat",
+      "Kamera proctoring untuk peserta korporat",
+      "Redis waiting room untuk admission control saat beban tinggi",
+      "117 test ditambahkan dalam satu hari untuk area yang belum teruji",
+    ],
+    failure: {
+      title: "Logika scoring DISC salah sejak awal",
+      story:
+        "Implementasi pertama penentuan kode profil DISC saya tulis berdasarkan asumsi — dan ternyata salah. Kesalahan ini baru ketahuan saat hasil scoring diverifikasi. Saya harus membaca ulang referensi metode scoring-nya, menulis ulang logika penentuan profil dari nol, lalu memvalidasi ulang seluruhnya.",
+      lesson:
+        "Kecerdasan buatan tidak bisa menebak aturan domain. Logic scoring harus diverifikasi ke sumber referensi, bukan ke intuisi — dan harus ada test yang membuktikannya benar, bukan cuma membuktikannya jalan.",
+    },
+    stack: [
+      "Next.js 16",
+      "TypeScript",
+      "Prisma",
+      "PostgreSQL",
+      "Redis",
+      "Playwright",
+      "k6",
+      "GitLab CI",
+      "Sentry",
+    ],
+    metrics: [
+      "4 instrumen tes",
+      "3 peran pengguna",
+      "50+ halaman UI",
+      "E2E tested",
+    ],
+    visual: {
+      frame: "browser",
+      src: null,
+      alt: "Tampilan halaman ujian PsikoTest sisi peserta",
+      caption: "[ISI — screenshot layar peserta, data dummy]",
+    },
+  },
+  {
+    slug: "chatxpress",
+    teritori: "Teritori 02 · Mobile",
+    title: "ChatXpress",
+    tagline: "Shared inbox WhatsApp untuk tim layanan pelanggan",
+    period: "AGU — DES 2026",
+    role: "Mobile developer — Flutter, dari nol",
+    problem:
+      "Tim layanan pelanggan membutuhkan satu kotak masuk bersama untuk banyak akun WhatsApp — beberapa agen membalas pesan dari perangkat masing-masing tanpa bentrok. Masalah pribadinya: saya dilempar ke proyek ini di minggu kedua Agustus tanpa pernah menulis satu baris Flutter pun sebelumnya.",
+    built: [
+      "Aplikasi mobile Flutter + Riverpod dari nol",
+      "Autentikasi multi-akun dengan pemilihan akun",
+      "Chat list dan chat room dengan sinkronisasi real-time",
+      "Pesan suara ala WhatsApp",
+      "Rebrand lengkap: nama, logo, dan maskot",
+      "Panduan pengguna dengan screenshot yang di-generate otomatis",
+    ],
+    failure: {
+      title: "Koneksi socket putus diam-diam",
+      story:
+        "Koneksi real-time aplikasi beberapa kali putus tanpa terdeteksi — pesan tidak masuk, dan tidak ada indikasi apa pun di UI. Masalahnya baru terasa saat dipakai dalam kondisi jaringan nyata yang tidak stabil, bukan di koneksi kantor yang bagus.",
+      lesson:
+        "Real-time bukan soal berhasil connect sekali — tapi soal bagaimana sistem berperilaku saat koneksi jelek. Sekarang saya selalu menguji fitur jaringan dalam kondisi jaringan yang buruk, bukan cuma yang ideal.",
+    },
+    stack: ["Flutter", "Dart", "Riverpod", "WebSocket", "GO Router"],
+    metrics: [
+      "0 baris Flutter sebelumnya",
+      "16 layar terdokumentasi",
+      "Rebrand penuh",
+    ],
+    visual: {
+      frame: "phone",
+      src: "/projects/chatxpress-login.png",
+      alt: "Layar login ChatXpress dengan badge MOCK — environment data palsu",
+      caption: "DOK.02 — layar login, environment mock",
+    },
+  },
+];

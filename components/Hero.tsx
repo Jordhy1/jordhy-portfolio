@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { ArrowDown, Mail } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "./icons";
 
@@ -19,75 +20,60 @@ const socials = [
   },
 ];
 
-const buildCapabilities = [
-  {
-    label: "Web applications",
-    description: "Authentication, roles, database-backed workflows, and deployment.",
-  },
-  {
-    label: "Admin dashboards",
-    description: "Clear interfaces for managing data, users, and daily operations.",
-  },
-  {
-    label: "Responsive interfaces",
-    description: "Maintainable experiences that work across screen sizes.",
-  },
-];
-
 export default function Hero() {
   return (
     <section className="mx-auto mt-24 max-w-7xl px-6">
-      <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
+      <div className="grid gap-12 lg:grid-cols-[1.2fr_1fr] lg:items-center">
         {/* Left — intro */}
         <div className="relative z-10 flex w-full flex-col justify-center py-8 sm:py-12">
-          {/* Status badge */}
-          <div className="mb-6 inline-flex w-fit items-center gap-2 rounded-full border border-border bg-bg px-3 py-1.5">
+          {/* Logbook label */}
+          <div className="mb-6 inline-flex w-fit items-center gap-2 rounded-full border border-border bg-surface px-3 py-1.5">
             <span className="relative flex h-2 w-2">
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-60" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
             </span>
             <span className="font-mono text-xs text-muted">
-              Available for freelance &amp; internship
+              LOGBOOK MAGANG · PT BEONE OPTIMA SOLUSI · 01 JUL — 12 DES 2026
             </span>
           </div>
 
-          <h1 className="text-4xl font-bold leading-[1.08] tracking-tight text-text sm:text-5xl">
+          <h1 className="font-serif text-5xl font-semibold leading-[1.05] tracking-tight text-text sm:text-6xl">
             Jordhy Rifky
             <br />
-            Pratama<span className="text-accent">.</span>
+            Pratama<span className="text-accent2">.</span>
           </h1>
 
           <p className="mt-4 font-mono text-sm text-accent-readable sm:text-base">
-            full-stack web developer
+            full-stack developer
           </p>
 
           <p className="mt-5 max-w-md text-sm leading-relaxed text-muted sm:text-base">
-            I build web applications end to end: responsive interfaces,
-            authentication and roles, database-backed features, and deployment.
-            I use React, Next.js, and Laravel to turn product requirements into
-            maintainable products.
+            Mahasiswa D4 Sistem Informasi Kota Cerdas. Selama 5,5 bulan magang
+            di PT Beone Optima Solusi, saya membangun dua sistem production
+            nyata: platform psikotes online dan aplikasi shared inbox WhatsApp
+            untuk tim layanan pelanggan.
           </p>
 
           {/* CTA */}
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <a
-              href="#projects"
+              href="#proyek-magang"
               className="inline-flex items-center gap-2 rounded-lg bg-accent px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-accent/25 transition-all hover:opacity-90 dark:text-black"
             >
-              View Projects
+              Lihat Proyek Magang
               <ArrowDown className="h-4 w-4" />
             </a>
             <a
               href="#contact"
               className="inline-flex items-center gap-2 rounded-lg border border-border2 px-5 py-2.5 text-sm font-semibold text-text transition-colors hover:border-accent-readable hover:text-accent-readable"
             >
-              Get in Touch
+              Hubungi Saya
             </a>
             <a
               href="/resume"
               className="inline-flex items-center gap-2 rounded-lg px-2.5 py-2.5 text-sm font-semibold text-muted transition-colors hover:text-accent-readable"
             >
-              View Resume
+              Lihat Resume
             </a>
           </div>
 
@@ -108,27 +94,30 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* Right — capability summary */}
-        <div className="relative flex items-center p-0 lg:p-8">
-          <article className="w-full rounded-2xl border border-border bg-bg p-6 sm:p-7">
-            <p className="font-mono text-xs uppercase tracking-wider text-accent-readable">
-              What I build
-            </p>
-            <h2 className="mt-4 text-2xl font-semibold tracking-tight text-text">
-              From idea to usable product
-            </h2>
-            <div className="mt-5 space-y-5">
-              {buildCapabilities.map((capability, index) => (
-                <div key={capability.label} className="flex gap-4 border-b border-border pb-4 last:border-0 last:pb-0">
-                  <span className="font-mono text-xs text-accent-readable">0{index + 1}</span>
-                  <div>
-                    <h3 className="font-semibold text-text">{capability.label}</h3>
-                    <p className="mt-1 text-sm leading-relaxed text-muted">{capability.description}</p>
-                  </div>
-                </div>
-              ))}
+        {/* Right — foto dokumentasi lapangan */}
+        <div className="relative flex items-center justify-center p-0 lg:p-8">
+          <figure className="w-full max-w-sm">
+            <div className="mb-2 flex items-center justify-between font-mono text-[0.65rem] tracking-wide text-muted">
+              <span>6.23°LS — 106.67°BT</span>
+              <span>TANGERANG, BANTEN</span>
             </div>
-          </article>
+            <div className="rounded-xl border border-border bg-surface p-2.5 shadow-sm">
+              <div className="relative aspect-[4/5] overflow-hidden rounded-lg">
+                <Image
+                  src="/Jordhy PICT.png"
+                  alt="Foto formal Jordhy Rifky Pratama dengan setelan jas hitam"
+                  fill
+                  priority
+                  sizes="(min-width: 1024px) 33vw, 90vw"
+                  className="object-cover object-top"
+                />
+              </div>
+            </div>
+            <figcaption className="mt-2 flex items-center justify-between font-mono text-[0.65rem] tracking-wide text-muted">
+              <span>DOK.01 — JORDHY RIFKY PRATAMA</span>
+              <span>EKSPEDISI 2026</span>
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>

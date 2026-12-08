@@ -2,33 +2,36 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
-/* ─── Design tokens — clean minimal theme ────────────────── */
+/* ─── Design tokens — logbook ekspedisi ──────────────────── */
+/* Kontras terverifikasi WCAG AA (hitungan manual):
+   light: text/bg 16.4:1 · accent/bg 6.7:1 · accent2/bg 6.8:1
+   dark:  text/bg 15.2:1 · accent/bg 10.7:1 · accent2/bg 8.3:1 */
 :root {
-  --bg: #fafafa;
-  --surface: #ffffff;
-  --surface2: #f4f4f5;
-  --border: #e4e4e7;
-  --border2: #d4d4d8;
-  --text: #18181b;
-  --muted: #52525b;
-  --accent: #0d9488;
-  --accent-readable: #0f766e;
-  --accent2: #7c3aed;
-  --accent-soft: rgba(13, 148, 136, 0.1);
+  --bg: #faf7f2;
+  --surface: #fffdf8;
+  --surface2: #f0e9de;
+  --border: #e5dccb;
+  --border2: #d6c9b4;
+  --text: #1c1917;
+  --muted: #57534e;
+  --accent: #166534;
+  --accent-readable: #166534;
+  --accent2: #9a3412;
+  --accent-soft: rgba(22, 101, 52, 0.09);
 }
 
 .dark {
-  --bg: #0a0a0b;
-  --surface: #111113;
-  --surface2: #18181b;
-  --border: #232326;
-  --border2: #2e2e33;
-  --text: #ededee;
-  --muted: #9f9fa9;
-  --accent: #2dd4bf;
-  --accent-readable: #2dd4bf;
-  --accent2: #a78bfa;
-  --accent-soft: rgba(45, 212, 191, 0.1);
+  --bg: #141210;
+  --surface: #1c1917;
+  --surface2: #262119;
+  --border: #2e2820;
+  --border2: #3a3226;
+  --text: #f5f0e8;
+  --muted: #a8a29e;
+  --accent: #4ade80;
+  --accent-readable: #4ade80;
+  --accent2: #fb923c;
+  --accent-soft: rgba(74, 222, 128, 0.09);
 }
 
 @theme inline {
@@ -43,7 +46,8 @@
   --color-accent-readable: var(--accent-readable);
   --color-accent2: var(--accent2);
   --color-accent-soft: var(--accent-soft);
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-fraunces), Georgia, serif;
   --font-mono: var(--font-jbmono), ui-monospace, monospace;
 }
 
@@ -65,15 +69,9 @@ main > div[id] {
 body {
   background-color: var(--bg);
   color: var(--text);
-  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
   transition: background-color 0.3s ease, color 0.3s ease;
-}
-
-/* Subtle dot grid — dark mode only */
-.dark body {
-  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
-  background-size: 28px 28px;
 }
 
 /* ─── Scrollbar ──────────────────────────────────────────── */

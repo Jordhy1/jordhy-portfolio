@@ -35,7 +35,7 @@ export default function Contact() {
   return (
     <section id="contact" className="mx-auto max-w-7xl px-6 py-24">
       {/* Section header */}
-      <div className="fade-up mb-12">
+      <div className=" mb-12">
         <p className="font-mono text-sm text-accent">03. Contact</p>
         <h2 className="mt-2 text-3xl font-bold tracking-tight text-text sm:text-4xl">
           Let&apos;s build something great
@@ -44,7 +44,7 @@ export default function Contact() {
 
       <div className="grid gap-12 md:grid-cols-2">
         {/* Left — info + socials */}
-        <div className="fade-up">
+        <div className="">
           <p className="leading-relaxed text-muted">
             I&apos;m open to opportunities where I can contribute as a full-stack
             developer. If you&apos;re a recruiter or part of a team building useful
@@ -88,7 +88,7 @@ export default function Contact() {
         <form
           action="https://formspree.io/f/mqedllbp"
           method="POST"
-          className="fade-up space-y-5"
+          className=" space-y-5"
         >
           <div className="space-y-1.5">
             <label

@@ -3,7 +3,7 @@ import { CheckCircle2, GraduationCap, MapPin } from "lucide-react";
 export default function About() {
   return (
     <section id="about" className="mx-auto max-w-7xl px-6 py-24">
-      <div className="fade-up mb-12">
+      <div className=" mb-12">
         <p className="font-mono text-sm text-accent">02. About</p>
         <h2 className="mt-2 text-3xl font-bold tracking-tight text-text sm:text-4xl">
           About me
@@ -11,7 +11,7 @@ export default function About() {
       </div>
 
       <div className="grid gap-12 md:grid-cols-5">
-        <div className="fade-up space-y-4 md:col-span-3">
+        <div className=" space-y-4 md:col-span-3">
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-muted">
             <span className="inline-flex items-center gap-1.5">
               <GraduationCap className="h-4 w-4 text-accent" />
@@ -44,7 +44,7 @@ export default function About() {
           </p>
         </div>
 
-        <div className="fade-up md:col-span-2">
+        <div className=" md:col-span-2">
           <h3 className="mb-4 font-mono text-xs uppercase tracking-wider text-accent">
             How I work
           </h3>

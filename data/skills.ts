@@ -1,46 +1,52 @@
-export type SkillArea = {
-  area: string;
-  before: string;
-  after: string;
-  // level 1-5 untuk profil elevasi — kualitatif, bukan persentase
-  beforeLevel: number;
-  afterLevel: number;
+export type DiffFile = {
+  file: string;
+  context: string[];
+  removed: string[];
+  added: string[];
 };
 
-export const skillAreas: SkillArea[] = [
+export const skillDiff: DiffFile[] = [
   {
-    area: "React & Next.js",
-    before: "Bisa membangun project sendiri dari tutorial dan dokumentasi",
-    after: "Membangun sistem production: arsitektur, security, performance, dan patch keamanan framework",
-    beforeLevel: 2,
-    afterLevel: 4,
+    file: "peran.md",
+    context: [],
+    removed: ["Backend-oriented — logika, database, API; frontend seadanya yang penting jalan"],
+    added: ["Fullstack production — database, API, tampilan, test, sampai rilis"],
   },
   {
-    area: "Mobile — Flutter",
-    before: "Nol — belum pernah menulis satu baris pun",
-    after: "Membangun aplikasi production: state management, real-time sync, sampai rebrand dan panduan pengguna",
-    beforeLevel: 0,
-    afterLevel: 3,
+    file: "web.md",
+    context: ["React, Next.js, TypeScript"],
+    removed: ["Level project latihan — jalan di laptop sendiri sudah cukup"],
+    added: [
+      "Level production — keamanan, performance, dan patch kritikal framework",
+      "UX lengkap: loading, error, empty state, navigasi keyboard",
+    ],
   },
   {
-    area: "Testing & CI",
-    before: "Testing berarti dicoba manual di browser sendiri",
-    after: "E2E Playwright, quality gate CI, audit area yang belum teruji — 117 test dalam satu hari",
-    beforeLevel: 1,
-    afterLevel: 4,
+    file: "mobile.md",
+    context: [],
+    removed: ["Flutter: nol — belum pernah menulis satu baris pun"],
+    added: [
+      "Flutter production: Riverpod, sinkronisasi real-time, multi-akun",
+      "Sampai rebrand produk dan panduan pengguna yang di-generate otomatis",
+    ],
   },
   {
-    area: "Cakupan fullstack",
-    before: "Backend-oriented — logika, database, dan API; frontend seadanya yang penting jalan",
-    after: "Fullstack production — frontend yang terasa seperti produk: design system, state management, dan UX lengkap dengan loading, error, dan empty state",
-    beforeLevel: 1,
-    afterLevel: 4,
+    file: "pengujian.md",
+    context: [],
+    removed: ["Pengujian: coba manual di browser sendiri"],
+    added: [
+      "E2E Playwright dan unit test — bug fix diawali test yang gagal",
+      "Quality gate CI: lint, typecheck, test wajib hijau sebelum merge",
+    ],
   },
   {
-    area: "Komunikasi tim",
-    before: "Terbiasa mengerjakan project sendirian dari awal sampai akhir",
-    after: "Laporan tertulis terstruktur, dokumentasi untuk pengguna lain, dan menjelaskan keputusan teknis ke non-teknis",
-    beforeLevel: 1,
-    afterLevel: 3,
+    file: "cara-kerja.md",
+    context: ["Problem solving, belajar mandiri"],
+    removed: ["Terbiasa mengerjakan semuanya sendirian dari awal sampai akhir"],
+    added: [
+      "Laporan tertulis terstruktur — mingguan dan bulanan",
+      "Dokumentasi yang dipakai orang lain: panduan pengguna, handover",
+      "Menjelaskan keputusan teknis ke orang non-teknis",
+    ],
   },
 ];

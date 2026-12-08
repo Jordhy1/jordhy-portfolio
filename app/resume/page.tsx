@@ -10,12 +10,12 @@ type Entry = {
 
 const experience: Entry[] = [
   {
-    title: "Full-Stack Developer Intern — PT Beone Optima Solusi",
-    period: "Jul — Des 2026",
+    title: "Full-Stack Developer Intern, PT Beone Optima Solusi",
+    period: "Jul s.d. Des 2026",
     location: "Tangerang, Banten",
     points: [
-      "Membangun dan merawat platform asesmen psikologi online (Next.js, TypeScript, Prisma, PostgreSQL) — exam engine, scoring 4 instrumen, laporan PDF, payment gateway",
-      "Membangun aplikasi mobile shared inbox WhatsApp (Flutter, Riverpod) dari nol — tanpa pengalaman Flutter sebelumnya",
+      "Membangun dan merawat platform asesmen psikologi online (Next.js, TypeScript, Prisma, PostgreSQL), termasuk exam engine, scoring 4 instrumen, laporan PDF, dan payment gateway",
+      "Membangun aplikasi mobile shared inbox WhatsApp (Flutter, Riverpod) dari nol tanpa pengalaman Flutter sebelumnya",
       "Menangani insiden production, patch keamanan framework, dan persiapan skala beban tinggi dengan Redis waiting room",
       "E2E testing Playwright, quality gate CI, dan 117 test ditambahkan dalam satu hari",
     ],
@@ -24,8 +24,8 @@ const experience: Entry[] = [
 
 const education: Entry[] = [
   {
-    title: "D4 Sistem Informasi Kota Cerdas — Politeknik Indramayu",
-    period: "2023 — sekarang",
+    title: "D4 Sistem Informasi Kota Cerdas, Politeknik Indramayu",
+    period: "2023 sampai sekarang",
     location: "Indramayu, Jawa Barat",
     points: [
       "Membangun 3 sistem berbasis web: absensi organisasi, pengaduan masyarakat desa, dan peringatan dini banjir",
@@ -34,7 +34,7 @@ const education: Entry[] = [
   },
   {
     title: "SMA Negeri 1 Tukdana",
-    period: "2020 — 2023",
+    period: "2020 sampai 2023",
     location: "Indramayu, Jawa Barat",
     points: [
       "Membangun website kalkulator profit trading game Growtopia",
@@ -97,7 +97,7 @@ export default function ResumePage() {
         </h1>
         <p className="mt-4 max-w-xl leading-relaxed text-muted">
           Ringkasan pengalaman kerja dan latar belakang akademik.
-          [ISI — tombol unduh PDF menyusul setelah CV final]
+          [ISI: tombol unduh PDF menyusul setelah CV final]
         </p>
       </Reveal>
 

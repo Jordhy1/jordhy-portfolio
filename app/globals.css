@@ -2,7 +2,7 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
-/* ─── Design tokens — logbook ekspedisi ──────────────────── */
+/* ─── Design tokens: logbook ekspedisi ──────────────────── */
 /* Kontras terverifikasi WCAG AA (hitungan manual):
    light: text/bg 16.4:1 · accent/bg 6.7:1 · accent2/bg 6.8:1
    dark:  text/bg 15.2:1 · accent/bg 10.7:1 · accent2/bg 8.3:1 */

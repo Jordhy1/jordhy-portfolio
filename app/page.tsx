@@ -23,7 +23,7 @@ export default function Home() {
           <p className="text-sm text-muted">
             jordhy<span className="text-accent">.dev</span>
           </p>
-          <p className="text-xs text-muted">6.23°LS — 106.67°BT</p>
+          <p className="text-xs text-muted">6.23°LS, 106.67°BT</p>
           <p className="text-xs text-muted">
             © {new Date().getFullYear()} Jordhy Rifky Pratama · Full-Stack Developer
           </p>

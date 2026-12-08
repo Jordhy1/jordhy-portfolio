@@ -5,8 +5,8 @@ export default function Archive() {
   return (
     <Reveal className="mx-auto mt-20 max-w-7xl px-6 sm:mt-24">
       <p className="border-t border-border pt-6 text-sm leading-relaxed text-muted">
-        Proyek sebelum magang — sistem pengaduan desa, absensi organisasi, dan
-        peringatan dini banjir — ada di{" "}
+        Proyek sebelum magang: sistem pengaduan desa, absensi organisasi, dan
+        peringatan dini banjir ada di{" "}
         <a
           href="https://github.com/Jordhy1"
           target="_blank"

@@ -36,17 +36,20 @@ export default function Contact() {
     <section id="contact" className="mx-auto max-w-7xl px-6 py-24">
       {/* Section header */}
       <div className=" mb-12">
-        <p className="text-sm font-semibold text-accent-readable">Bab 05 — Kontak</p>
+        <p className="text-sm font-semibold text-accent-readable">Bab 05: Kontak</p>
         <h2 className="mt-2 text-3xl font-bold tracking-tight text-text sm:text-4xl">
           Mari berdiskusi.
         </h2>
       </div>
 
       <div className="grid gap-12 md:grid-cols-2">
-        {/* Left — info + socials */}
+        {/* Left: info + socials */}
         <div className="">
           <p className="leading-relaxed text-muted">
-            Terbuka untuk kesempatan sebagai full-stack developer — junior role, freelance, maupun kolaborasi. Kalau kamu recruiter atau bagian dari tim yang membangun produk berguna, silakan hubungi — jalur tercepat WhatsApp atau email.
+            Terbuka untuk kesempatan sebagai full-stack developer, junior role,
+            freelance, maupun kolaborasi. Kalau kamu recruiter atau bagian dari tim
+            yang membangun produk berguna, silakan hubungi saya. Jalur tercepat
+            melalui WhatsApp atau email.
           </p>
 
           <a
@@ -82,7 +85,7 @@ export default function Contact() {
           </ul>
         </div>
 
-        {/* Right — form */}
+        {/* Right: form */}
         <form
           action="https://formspree.io/f/mqedllbp"
           method="POST"

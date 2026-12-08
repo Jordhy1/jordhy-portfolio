@@ -7,13 +7,13 @@ export default function Journey() {
     <section id="perjalanan" className="mx-auto mt-28 max-w-7xl px-6 sm:mt-36">
       <Reveal>
         <p className="text-sm font-semibold text-accent-readable">
-          Bab 02 — Perjalanan magang
+          Bab 02: Perjalanan magang
         </p>
         <h2 className="mt-3 max-w-2xl font-serif text-3xl font-semibold tracking-tight text-text sm:text-5xl">
           23 minggu, lima fase, satu rute.
         </h2>
         <p className="mt-4 max-w-xl text-sm leading-relaxed text-muted sm:text-base">
-          Diringkas dari catatan bulanan yang memang saya tulis selama magang —
+          Diringkas dari catatan bulanan yang memang saya tulis selama magang,
           bukan diceritakan ulang belakangan. Termasuk bagian yang gagal.
         </p>
       </Reveal>
@@ -34,7 +34,7 @@ export default function Journey() {
           />
           <div className="lg:mx-auto lg:w-fit lg:text-center">
             <p className="text-sm font-semibold text-accent2">
-              Titik berangkat — 01 Jul 2026 · Indramayu → Tangerang
+              Titik berangkat: 01 Jul 2026 · Indramayu → Tangerang
             </p>
           </div>
         </div>
@@ -58,7 +58,7 @@ export default function Journey() {
                           {wp.month} · {wp.period}
                         </p>
                         <p className="text-sm font-semibold text-muted">
-                          Fase — {wp.phase}
+                          Fase: {wp.phase}
                         </p>
                       </div>
                       <h3 className="mt-3 font-serif text-xl font-semibold tracking-tight text-text sm:text-2xl">
@@ -89,7 +89,7 @@ export default function Journey() {
           />
           <div className="lg:mx-auto lg:w-fit lg:text-center">
             <p className="text-sm font-semibold text-accent2">
-              Tiba — 12 Des 2026 · 23 minggu kemudian
+              Tiba: 12 Des 2026 · 23 minggu kemudian
             </p>
           </div>
         </div>

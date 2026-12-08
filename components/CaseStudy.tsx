@@ -41,7 +41,7 @@ function VisualFrame({ visual, title }: { visual: CaseStudyType["visual"]; title
           <span className="h-2.5 w-2.5 rounded-full bg-border2" />
           <span className="h-2.5 w-2.5 rounded-full bg-border2" />
           <span className="ml-3 text-xs text-muted">
-            {title.toLowerCase()}.local — environment lokal
+            {title.toLowerCase()}.local (environment lokal)
           </span>
         </div>
         <div className="relative aspect-[16/10] bg-surface2">
@@ -86,7 +86,7 @@ function WaypointDivider() {
 function Entry({ project, flip }: { project: CaseStudyType; flip: boolean }) {
   return (
     <article className="grid gap-10 lg:grid-cols-2 lg:gap-14">
-      {/* visual — sticky di desktop supaya mengisi ruang saat konten panjang */}
+      {/* visual: sticky di desktop supaya mengisi ruang saat konten panjang */}
       <div className={flip ? "lg:order-2" : ""}>
         <div className="space-y-6 lg:sticky lg:top-24">
           <VisualFrame visual={project.visual} title={project.title} />
@@ -114,7 +114,7 @@ function Entry({ project, flip }: { project: CaseStudyType; flip: boolean }) {
       {/* content */}
       <div className={flip ? "lg:order-1" : ""}>
         <p className="text-sm font-semibold text-accent2">
-          {project.teritori} — {project.period}
+          {project.teritori}, {project.period}
         </p>
         <h3 className="mt-3 font-serif text-3xl font-semibold tracking-tight text-text sm:text-4xl">
           {project.title}
@@ -129,7 +129,7 @@ function Entry({ project, flip }: { project: CaseStudyType; flip: boolean }) {
         </div>
 
         <p className="mt-5 text-sm font-semibold text-accent-readable">
-          Peran — {project.role}
+          Peran: {project.role}
         </p>
 
         {/* alur pengguna */}
@@ -156,7 +156,7 @@ function Entry({ project, flip }: { project: CaseStudyType; flip: boolean }) {
           <p className="mt-2 text-sm leading-relaxed text-muted">{project.failure.story}</p>
           <p className="mt-3 text-sm leading-relaxed text-text">
             <span className="text-sm font-semibold text-accent-readable">
-              Pelajaran —{" "}
+              Pelajaran:{" "}
             </span>
             {project.failure.lesson}
           </p>
@@ -193,14 +193,14 @@ export default function CaseStudy() {
     <section id="proyek-magang" className="mx-auto mt-16 max-w-7xl px-6 sm:mt-24">
       <Reveal>
         <p className="text-sm font-semibold text-accent-readable">
-          Bab 01 — Proyek selama magang
+          Bab 01: Proyek selama magang
         </p>
         <h2 className="mt-3 max-w-2xl font-serif text-3xl font-semibold tracking-tight text-text sm:text-5xl">
           Dua sistem production, dua dunia berbeda.
         </h2>
         <p className="mt-4 max-w-xl text-sm leading-relaxed text-muted sm:text-base">
           Keduanya dibangun untuk dipakai orang sungguhan, bukan untuk portofolio.
-          Yang bisa saya tunjukkan di sini dibatasi aturan kerahasiaan perusahaan —
+          Yang bisa saya tunjukkan di sini dibatasi aturan kerahasiaan perusahaan,
           jadi yang saya tunjukkan adalah cara berpikirnya, bukan cuma tampilannya.
         </p>
       </Reveal>

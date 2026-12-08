@@ -32,24 +32,24 @@ export const internshipProjects: CaseStudy[] = [
     slug: "psikotest",
     teritori: "Teritori 01 · Web",
     title: "PsikoTest",
-    tagline: "Platform asesmen psikologi online — dari nol sampai production",
-    period: "JUL — DES 2026",
+    tagline: "Platform asesmen psikologi online dari nol sampai production",
+    period: "JUL s.d. DES 2026",
     role: "Full-stack developer, end-to-end",
     problem:
-      "Tes psikologi konvensional itu merepotkan — harus datang ke lokasi, mengikuti jadwal kaku, dan menunggu lama hasilnya. Orang butuh psikotes online yang bisa dikerjakan dari mana saja, hasilnya cepat, dan tetap valid secara metode.",
+      "Tes psikologi konvensional itu merepotkan karena harus datang ke lokasi, mengikuti jadwal kaku, dan menunggu lama hasilnya. Orang butuh psikotes online yang bisa dikerjakan dari mana saja, hasilnya cepat, dan tetap valid secara metode.",
     flow: [
-      "Pengunjung datang ke landing — bisa langsung coba trial gratis 3 menit tanpa login",
+      "Pengunjung datang ke landing dan bisa langsung coba trial gratis 3 menit tanpa login",
       "Pilih asesmen, lalu selesaikan pembayaran",
-      "Kerjakan tes di exam engine — timer berjalan, jawaban tersimpan otomatis, soal bisa ditandai",
-      "Hasil terskor dan laporan bisa dilihat sesuai tier — trial, gratis, atau berbayar",
+      "Kerjakan tes di exam engine. Timer berjalan, jawaban tersimpan otomatis, soal bisa ditandai",
+      "Hasil terskor dan laporan bisa dilihat sesuai tier: trial, gratis, atau berbayar",
       "Untuk korporat: peserta dibuatkan akun oleh perusahaan dan ujiannya diawasi kamera",
     ],
     failure: {
       title: "Implementasi salah karena berasumsi",
       story:
-        "Di salah satu fitur inti, saya menulis logika berdasarkan asumsi tentang bagaimana aturannya bekerja — dan ternyata salah. Kesalahan ini baru ketahuan saat hasilnya diverifikasi terhadap referensi resmi. Saya harus mempelajari ulang dokumentasi metodenya, menulis ulang logika dari nol, lalu memvalidasi ulang seluruhnya.",
+        "Di salah satu fitur inti, saya menulis logika berdasarkan asumsi tentang bagaimana aturannya bekerja, dan ternyata salah. Kesalahan ini baru ketahuan saat hasilnya diverifikasi terhadap referensi resmi. Saya harus mempelajari ulang dokumentasi metodenya, menulis ulang logika dari nol, lalu memvalidasi ulang seluruhnya.",
       lesson:
-        "Aturan domain tidak bisa ditebak dari intuisi — harus diverifikasi ke sumber referensinya, dan harus ada test yang membuktikannya benar, bukan cuma membuktikannya jalan.",
+        "Aturan domain tidak bisa ditebak dari intuisi. Aturan harus diverifikasi ke sumber referensinya dan dibuktikan benar dengan test, bukan cuma dibuktikan berjalan.",
     },
     stack: [
       "Next.js 16",
@@ -70,13 +70,13 @@ export const internshipProjects: CaseStudy[] = [
     visual: {
       frame: "browser",
       src: "/projects/psikotest-exam.png",
-      alt: "Antarmuka pengerjaan tes PsikoTest: timer, navigasi 90 soal per blok, dan shortcut keyboard — environment lokal dengan data uji",
-      caption: "DOK.02 — exam engine, environment lokal + data uji",
+      alt: "Antarmuka pengerjaan tes PsikoTest: timer, navigasi 90 soal per blok, dan shortcut keyboard. Environment lokal dengan data uji",
+      caption: "DOK.02: exam engine, environment lokal + data uji",
     },
     extraVisual: {
       src: "/projects/psikotest-home.png",
       alt: "Halaman landing publik PsikoTest dengan penawaran trial gratis 3 menit",
-      caption: "DOK.03 — landing publik",
+      caption: "DOK.03: landing publik",
     },
   },
   {
@@ -84,22 +84,22 @@ export const internshipProjects: CaseStudy[] = [
     teritori: "Teritori 02 · Mobile",
     title: "ChatXpress",
     tagline: "Shared inbox WhatsApp untuk tim layanan pelanggan",
-    period: "AGU — DES 2026",
-    role: "Mobile developer — Flutter, dari nol",
+    period: "AGU s.d. DES 2026",
+    role: "Mobile developer, Flutter dari nol",
     problem:
-      "Tim layanan pelanggan kewalahan saat pesan masuk dari banyak akun WhatsApp — pesan terlewat, tidak jelas siapa membalas apa. Mereka butuh satu kotak masuk bersama yang bisa dipakai banyak agen sekaligus tanpa bentrok. Masalah pribadinya: saya dilempar ke proyek ini di minggu kedua Agustus tanpa pernah menulis satu baris Flutter pun sebelumnya.",
+      "Tim layanan pelanggan kewalahan saat pesan masuk dari banyak akun WhatsApp. Pesan terlewat dan tidak jelas siapa membalas apa. Mereka butuh satu kotak masuk bersama yang bisa dipakai banyak agen sekaligus tanpa bentrok. Masalah pribadinya, saya dilempar ke proyek ini di minggu kedua Agustus tanpa pernah menulis satu baris Flutter pun sebelumnya.",
     flow: [
       "Agen login, lalu memilih akun WhatsApp yang sedang dipegang",
-      "Masuk ke kotak masuk bersama — semua chat pelanggan ada di satu tempat",
+      "Masuk ke kotak masuk bersama. Semua chat pelanggan ada di satu tempat",
       "Membalas pesan secara real-time, termasuk pesan suara",
       "Percakapan tersinkron di semua perangkat agen",
     ],
     failure: {
       title: "Berhasil di kantor, gagal di dunia nyata",
       story:
-        "Ada fitur yang bekerja sempurna saat saya uji di koneksi kantor yang stabil — tapi ternyata gagal diam-diam dalam kondisi jaringan nyata yang tidak stabil. Tidak ada error, tidak ada indikasi apa pun di UI; masalahnya baru terasa saat aplikasi dipakai sungguhan.",
+        "Ada fitur yang bekerja sempurna saat saya uji di koneksi kantor yang stabil, tapi ternyata gagal diam-diam dalam kondisi jaringan nyata yang tidak stabil. Tidak ada error atau indikasi apa pun di UI. Masalahnya baru terasa saat aplikasi dipakai sungguhan.",
       lesson:
-        "Sistem yang baik bukan soal berhasil dalam kondisi ideal — tapi bagaimana ia berperilaku dalam kondisi terburuknya. Sekarang saya selalu menguji dalam kondisi jaringan yang buruk, bukan cuma yang ideal.",
+        "Sistem yang baik bukan hanya berhasil dalam kondisi ideal, tetapi juga harus berperilaku baik dalam kondisi terburuk. Sekarang saya selalu menguji dalam kondisi jaringan yang buruk, bukan cuma yang ideal.",
     },
     stack: ["Flutter", "Dart", "Riverpod", "WebSocket", "GO Router"],
     metrics: [
@@ -110,8 +110,8 @@ export const internshipProjects: CaseStudy[] = [
     visual: {
       frame: "phone",
       src: "/projects/chatxpress-login.png",
-      alt: "Layar login ChatXpress dengan badge MOCK — environment data palsu",
-      caption: "DOK.04 — layar login, environment mock",
+      alt: "Layar login ChatXpress dengan badge MOCK. Environment data palsu",
+      caption: "DOK.04: layar login, environment mock",
     },
   },
 ];

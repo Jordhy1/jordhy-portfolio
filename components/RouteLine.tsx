@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 
-// Garis rute yang tergambar mengikuti scroll — seek-safe, tanpa animasi untuk reduced-motion
+// Garis rute yang tergambar mengikuti scroll, tanpa animasi untuk reduced-motion
 export default function RouteLine() {
   const lineRef = useRef<HTMLDivElement>(null);
 

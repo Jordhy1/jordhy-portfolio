@@ -24,7 +24,7 @@ export default function Hero() {
   return (
     <section className="mx-auto mt-20 max-w-7xl px-6 sm:mt-24">
       <div className="grid gap-6 lg:grid-cols-[1.25fr_1fr] lg:items-center lg:gap-8">
-        {/* Left — intro */}
+        {/* Left: intro */}
         <div className="relative z-10 flex w-full flex-col justify-center py-4 sm:py-8">
           {/* Logbook label */}
           <div className="mb-6 inline-flex w-fit items-center gap-2 rounded-full border border-border bg-surface px-3 py-1.5">
@@ -33,7 +33,7 @@ export default function Hero() {
               <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
             </span>
             <span className="text-sm text-muted">
-              Logbook magang · <span className="hidden sm:inline">PT Beone Optima Solusi · </span>1 Jul — 12 Des 2026
+              Logbook magang · <span className="hidden sm:inline">PT Beone Optima Solusi · </span>1 Jul s.d. 12 Des 2026
             </span>
           </div>
 
@@ -50,7 +50,7 @@ export default function Hero() {
           <p className="mt-6 max-w-md text-sm leading-relaxed text-muted sm:text-base">
             Mahasiswa D4 Sistem Informasi Kota Cerdas yang selama 5,5 bulan
             magang di PT Beone Optima Solusi membangun dua sistem production
-            nyata — platform psikotes online dan aplikasi shared inbox WhatsApp
+            nyata, yaitu platform psikotes online dan aplikasi shared inbox WhatsApp
             untuk tim layanan pelanggan.
           </p>
 
@@ -94,7 +94,7 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* Right — foto dokumentasi lapangan */}
+        {/* Right: foto dokumentasi lapangan */}
         <div className="relative order-first flex items-center justify-start p-0 lg:order-none lg:justify-center lg:p-8">
           <figure className="relative w-full max-w-[11rem] sm:max-w-xs lg:max-w-sm">
             <div className="mb-2 flex items-center justify-between text-xs text-muted">
@@ -115,7 +115,7 @@ export default function Hero() {
               </div>
             </div>
             <figcaption className="mt-2 flex items-center justify-between text-xs text-muted">
-              <span>Foto 01<span className="hidden sm:inline"> — Jordhy Rifky Pratama</span></span>
+              <span>Foto 01<span className="hidden sm:inline">: Jordhy Rifky Pratama</span></span>
               <span className="hidden sm:inline">Ekspedisi 2026</span>
             </figcaption>
           </figure>

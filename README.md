@@ -1,7 +1,7 @@
-# Portfolio — Jordhy Rifky Pratama
+# Portfolio: Jordhy Rifky Pratama
 
-Logbook ekspedisi magang: 23 minggu di PT Beone Optima Solusi (Jul — Des 2026),
-membangun dua sistem production — platform psikotes online (PsikoTest) dan
+Logbook ekspedisi magang: 23 minggu di PT Beone Optima Solusi (Jul s.d. Des 2026),
+membangun dua sistem production: platform psikotes online (PsikoTest) dan
 aplikasi shared inbox WhatsApp (ChatXpress).
 
 ## Menjalankan lokal
@@ -14,7 +14,7 @@ npm run build && npm run start
 
 ## Struktur konten
 
-Semua konten ada di file data — edit tanpa menyentuh komponen:
+Semua konten ada di file data. Edit tanpa menyentuh komponen:
 
 | File | Isi |
 |---|---|
@@ -22,16 +22,16 @@ Semua konten ada di file data — edit tanpa menyentuh komponen:
 | `data/journal.ts` | Jurnal perjalanan magang per fase/bulan |
 | `data/skills.ts` | Skill sebelum vs sesudah magang |
 
-Konten yang belum final ditandai `[ISI — ...]` — cari marker itu sebelum deploy.
+Konten yang belum final ditandai `[ISI: ...]`. Cari marker itu sebelum deploy.
 
 ## Kredit aset
 
 | Aset | Sumber | Lisensi/hak |
 |---|---|---|
 | `public/jordhy.webp` | Foto formal milik Jordhy Rifky Pratama | Hak pribadi |
-| `public/projects/chatxpress-login.png` | Screenshot environment MOCK dari sistem panduan pengguna ChatXpress yang dibuat sendiri — tidak memuat data pengguna/internal | Dipakai dengan batasan: hanya layar non-admin, data palsu |
+| `public/projects/chatxpress-login.png` | Screenshot environment MOCK dari sistem panduan pengguna ChatXpress yang dibuat sendiri. Tidak memuat data pengguna/internal | Dipakai dengan batasan: hanya layar non-admin, data palsu |
 | Font Fraunces | Google Fonts (via next/font) | OFL |
-| Font Plus Jakarta Sans | Google Fonts (via next/font) | OFL — buatan Indonesia, juga dipakai di PsikoTest |
+| Font Plus Jakarta Sans | Google Fonts (via next/font) | OFL, buatan Indonesia dan juga dipakai di PsikoTest |
 | Font JetBrains Mono | Google Fonts (via next/font) | OFL |
 | Ikon | lucide-react | ISC |
 

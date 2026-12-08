@@ -5,7 +5,7 @@ export default function About() {
     <section id="tentang" className="mx-auto mt-28 max-w-7xl px-6 sm:mt-36">
       <Reveal>
         <p className="text-sm font-semibold text-accent-readable">
-          Bab 04 — Tentang saya
+          Bab 04: Tentang saya
         </p>
         <h2 className="mt-3 max-w-4xl font-serif text-3xl font-semibold tracking-tight text-text sm:text-5xl">
           Bermula dari kalkulator profit game.
@@ -18,20 +18,20 @@ export default function About() {
             <p>
               Saya mahasiswa D4 Sistem Informasi Kota Cerdas di Politeknik
               Indramayu. Perjalanan ke programming tidak dimulai dari kelas atau
-              bootcamp — tapi dari SMA, saat saya butuh cara menghitung profit
+              bootcamp, tapi dari SMA, saat saya butuh cara menghitung profit
               trading di game Growtopia dan memutuskan membangun websitenya
               sendiri. Dari situ saya belajar web development secara mandiri.
             </p>
             <p>
               Polanya tidak pernah berubah sejak itu: butuh sesuatu, bangun
               sendiri, belajar dari kegagalannya. Sistem pengaduan desa,
-              absensi organisasi, peringatan dini banjir — semuanya lahir dari
+              absensi organisasi, peringatan dini banjir. Semuanya lahir dari
               kebutuhan nyata di sekitar saya, jauh sebelum magang dimulai.
             </p>
             <p>
               Magang di PT Beone Optima Solusi adalah pertama kalinya saya
               bekerja dalam standar industri: code review, testing wajib, CI,
-              dan konsekuensi nyata kalau sistem rusak — karena ada pengguna
+              dan konsekuensi nyata kalau sistem rusak karena ada pengguna
               sungguhan di ujungnya. Lima setengah bulan itu mengubah cara saya
               menulis kode lebih dari bertahun-tahun belajar sendiri.
             </p>
@@ -46,9 +46,9 @@ export default function About() {
             <dl className="mt-4 space-y-3">
               {[
                 ["Basis", "Indramayu, Jawa Barat"],
-                ["Pendidikan", "D4 Sistem Informasi Kota Cerdas — Politeknik Indramayu, 2023 — sekarang"],
-                ["Magang", "PT Beone Optima Solusi, Tangerang — 01 Jul s.d. 12 Des 2026"],
-                ["Fokus", "Full-stack web — React/Next.js; mobile Flutter"],
+                ["Pendidikan", "D4 Sistem Informasi Kota Cerdas, Politeknik Indramayu, 2023 sampai sekarang"],
+                ["Magang", "PT Beone Optima Solusi, Tangerang, 01 Jul s.d. 12 Des 2026"],
+                ["Fokus", "Full-stack web, React/Next.js; mobile Flutter"],
                 ["Status", "Terbuka untuk junior role & freelance"],
               ].map(([term, value]) => (
                 <div key={term} className="border-b border-border pb-2.5 last:border-0 last:pb-0">

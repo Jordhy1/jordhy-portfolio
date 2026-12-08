@@ -30,7 +30,7 @@ export const journalWaypoints: JournalWaypoint[] = [
     story:
       "Pertengahan bulan, pekerjaan bercabang dua: pengamanan sistem web yang sudah berjalan, dan — tanpa pernah menulis Flutter sebelumnya — saya ditugaskan membangun aplikasi mobile. Di sinilah teritori kedua ekspedisi dimulai.",
     highlights: [
-      "Pengamanan: rate limiting, HMAC",
+      "Penguatan keamanan sistem setelah review",
       "Flutter dari nol dalam hitungan hari",
       "Versi pertama aplikasi mobile lahir",
     ],
@@ -43,9 +43,9 @@ export const journalWaypoints: JournalWaypoint[] = [
     story:
       "Bulan perubahan cara berpikir: testing otomatis, quality gate di CI, audit log, enkripsi. Kode yang dulu cukup asal jalan sekarang harus membuktikan dirinya benar setiap saat.",
     highlights: [
-      "E2E testing dengan Playwright",
+      "Testing otomatis end-to-end",
       "Quality gate di CI — lint, typecheck, test wajib hijau",
-      "Audit log dan enkripsi AES",
+      "Jejak audit dan perlindungan data sensitif",
     ],
   },
   {
@@ -58,8 +58,8 @@ export const journalWaypoints: JournalWaypoint[] = [
     highlights: [
       "Insiden production: kesalahan konfigurasi environment — ditemukan, diperbaiki, didokumentasikan",
       "Patch keamanan kritikal framework",
-      "Waiting room Redis untuk admission control",
-      "117 test ditambahkan dalam satu hari",
+      "Persiapan menghadapi beban pengguna serentak",
+      "Penambahan test besar-besaran untuk area yang belum teruji",
     ],
   },
   {

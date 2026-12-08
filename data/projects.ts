@@ -48,7 +48,6 @@ export const internshipProjects: CaseStudy[] = [
       "TypeScript",
       "Prisma",
       "PostgreSQL",
-      "Redis",
       "Playwright",
       "k6",
       "GitLab CI",

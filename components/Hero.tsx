@@ -43,7 +43,7 @@ export default function Hero() {
             Pratama<span className="text-accent2">.</span>
           </h1>
 
-          <p className="mt-5 inline-block self-start -rotate-2 rounded-lg bg-highlight px-3 py-1 text-sm font-semibold text-text sm:text-base">
+          <p className="mt-4 text-base font-semibold text-accent-readable sm:text-lg">
             full-stack developer
           </p>
 

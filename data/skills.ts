@@ -30,6 +30,13 @@ export const skillAreas: SkillArea[] = [
     afterLevel: 4,
   },
   {
+    area: "Cakupan fullstack",
+    before: "Backend-oriented — logika, database, dan API; frontend seadanya yang penting jalan",
+    after: "Fullstack production — frontend yang terasa seperti produk: design system, state management, dan UX lengkap dengan loading, error, dan empty state",
+    beforeLevel: 1,
+    afterLevel: 4,
+  },
+  {
     area: "Komunikasi tim",
     before: "Terbiasa mengerjakan project sendirian dari awal sampai akhir",
     after: "Laporan tertulis terstruktur, dokumentasi untuk pengguna lain, dan menjelaskan keputusan teknis ke non-teknis",

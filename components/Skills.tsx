@@ -2,8 +2,9 @@ import { skillAreas } from "@/data/skills";
 import Reveal from "./Reveal";
 
 // profil elevasi: level 0-5 dipetakan kualitatif, bukan persentase
+const xs = [100, 250, 400, 550, 700];
+
 function elevationPath(levels: number[]): string {
-  const xs = [110, 310, 510, 710];
   const base = 176;
   const step = 27;
   const pts = levels.map((lv, i) => [xs[i], base - lv * step]);
@@ -62,7 +63,7 @@ export default function Skills() {
             <path d={after} fill="none" className="stroke-accent" strokeWidth="2.5" />
             {/* marker + label stasiun */}
             {skillAreas.map((s, i) => {
-              const x = [110, 310, 510, 710][i];
+              const x = xs[i];
               return (
                 <g key={s.area}>
                   <circle cx={x} cy={176 - s.afterLevel * 27} r="4" className="fill-accent" />

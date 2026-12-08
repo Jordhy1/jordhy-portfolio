@@ -49,7 +49,7 @@ export default function About() {
             <dl className="mt-4 space-y-4">
               {[
                 ["Basis", "Indramayu, Jawa Barat"],
-                ["Pendidikan", "D4 Sistem Informasi Kota Cerdas — Politeknik Indramayu, 2022 — sekarang"],
+                ["Pendidikan", "D4 Sistem Informasi Kota Cerdas — Politeknik Indramayu, 2023 — sekarang"],
                 ["Magang", "PT Beone Optima Solusi, Tangerang — 01 Jul s.d. 12 Des 2026"],
                 ["Fokus", "Full-stack web — React/Next.js; mobile Flutter"],
                 ["Status", "Terbuka untuk junior role & freelance"],

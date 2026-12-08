@@ -25,7 +25,7 @@ const experience: Entry[] = [
 const education: Entry[] = [
   {
     title: "D4 Sistem Informasi Kota Cerdas — Politeknik Indramayu",
-    period: "2022 — sekarang",
+    period: "2023 — sekarang",
     location: "Indramayu, Jawa Barat",
     points: [
       "Membangun 3 sistem berbasis web: absensi organisasi, pengaduan masyarakat desa, dan peringatan dini banjir",

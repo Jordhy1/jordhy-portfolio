@@ -7,12 +7,12 @@ export default function About() {
         <p className="text-sm font-semibold text-accent-readable">
           Bab 04 — Tentang saya
         </p>
-        <h2 className="mt-3 max-w-2xl font-serif text-3xl font-semibold tracking-tight text-text sm:text-5xl">
+        <h2 className="mt-3 max-w-3xl font-serif text-3xl font-semibold tracking-tight text-text sm:text-5xl">
           Bermula dari kalkulator profit game.
         </h2>
       </Reveal>
 
-      <div className="mt-10 grid gap-10 lg:grid-cols-5 lg:gap-14">
+      <div className="mt-10 grid gap-10 lg:grid-cols-5 lg:items-start lg:gap-14">
         <Reveal className="lg:col-span-3">
           <div className="space-y-5 text-sm leading-relaxed text-muted sm:text-base">
             <p>

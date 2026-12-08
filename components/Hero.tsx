@@ -48,9 +48,9 @@ export default function Hero() {
           </p>
 
           <p className="mt-5 max-w-md text-sm leading-relaxed text-muted sm:text-base">
-            Mahasiswa D4 Sistem Informasi Kota Cerdas. Selama 5,5 bulan magang
-            di PT Beone Optima Solusi, saya membangun dua sistem production
-            nyata: platform psikotes online dan aplikasi shared inbox WhatsApp
+            Mahasiswa D4 Sistem Informasi Kota Cerdas yang selama 5,5 bulan
+            magang di PT Beone Optima Solusi membangun dua sistem production
+            nyata — platform psikotes online dan aplikasi shared inbox WhatsApp
             untuk tim layanan pelanggan.
           </p>
 

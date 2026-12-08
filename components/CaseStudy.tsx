@@ -23,9 +23,11 @@ function VisualFrame({ visual, title }: { visual: CaseStudyType["visual"]; title
             )}
           </div>
         </div>
-        <figcaption className="mt-3 text-center font-mono text-[0.65rem] tracking-wide text-muted">
-          {visual.caption}
-        </figcaption>
+        {visual.src && (
+          <figcaption className="mt-3 text-center font-mono text-[0.65rem] tracking-wide text-muted">
+            {visual.caption}
+          </figcaption>
+        )}
       </figure>
     );
   }
@@ -60,9 +62,11 @@ function VisualFrame({ visual, title }: { visual: CaseStudyType["visual"]; title
           )}
         </div>
       </div>
-      <figcaption className="mt-3 text-center font-mono text-[0.65rem] tracking-wide text-muted">
-        {visual.caption}
-      </figcaption>
+      {visual.src && (
+        <figcaption className="mt-3 text-center font-mono text-[0.65rem] tracking-wide text-muted">
+          {visual.caption}
+        </figcaption>
+      )}
     </figure>
   );
 }
@@ -81,10 +85,12 @@ function WaypointDivider() {
 
 function Entry({ project, flip }: { project: CaseStudyType; flip: boolean }) {
   return (
-    <article className="grid items-start gap-10 lg:grid-cols-2 lg:gap-14">
-      {/* visual */}
+    <article className="grid gap-10 lg:grid-cols-2 lg:gap-14">
+      {/* visual — sticky di desktop supaya mengisi ruang saat konten panjang */}
       <div className={flip ? "lg:order-2" : ""}>
-        <VisualFrame visual={project.visual} title={project.title} />
+        <div className="lg:sticky lg:top-24">
+          <VisualFrame visual={project.visual} title={project.title} />
+        </div>
       </div>
 
       {/* content */}

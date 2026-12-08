@@ -43,11 +43,11 @@ export const internshipProjects: CaseStudy[] = [
       "117 test ditambahkan dalam satu hari untuk area yang belum teruji",
     ],
     failure: {
-      title: "Logika scoring DISC salah sejak awal",
+      title: "Implementasi salah karena berasumsi",
       story:
-        "Implementasi pertama penentuan kode profil DISC saya tulis berdasarkan asumsi — dan ternyata salah. Kesalahan ini baru ketahuan saat hasil scoring diverifikasi. Saya harus membaca ulang referensi metode scoring-nya, menulis ulang logika penentuan profil dari nol, lalu memvalidasi ulang seluruhnya.",
+        "Di salah satu fitur inti, saya menulis logika berdasarkan asumsi tentang bagaimana aturannya bekerja — dan ternyata salah. Kesalahan ini baru ketahuan saat hasilnya diverifikasi terhadap referensi resmi. Saya harus mempelajari ulang dokumentasi metodenya, menulis ulang logika dari nol, lalu memvalidasi ulang seluruhnya.",
       lesson:
-        "Kecerdasan buatan tidak bisa menebak aturan domain. Logic scoring harus diverifikasi ke sumber referensi, bukan ke intuisi — dan harus ada test yang membuktikannya benar, bukan cuma membuktikannya jalan.",
+        "Aturan domain tidak bisa ditebak dari intuisi — harus diverifikasi ke sumber referensinya, dan harus ada test yang membuktikannya benar, bukan cuma membuktikannya jalan.",
     },
     stack: [
       "Next.js 16",
@@ -91,11 +91,11 @@ export const internshipProjects: CaseStudy[] = [
       "Panduan pengguna dengan screenshot yang di-generate otomatis",
     ],
     failure: {
-      title: "Koneksi socket putus diam-diam",
+      title: "Berhasil di kantor, gagal di dunia nyata",
       story:
-        "Koneksi real-time aplikasi beberapa kali putus tanpa terdeteksi — pesan tidak masuk, dan tidak ada indikasi apa pun di UI. Masalahnya baru terasa saat dipakai dalam kondisi jaringan nyata yang tidak stabil, bukan di koneksi kantor yang bagus.",
+        "Ada fitur yang bekerja sempurna saat saya uji di koneksi kantor yang stabil — tapi ternyata gagal diam-diam dalam kondisi jaringan nyata yang tidak stabil. Tidak ada error, tidak ada indikasi apa pun di UI; masalahnya baru terasa saat aplikasi dipakai sungguhan.",
       lesson:
-        "Real-time bukan soal berhasil connect sekali — tapi soal bagaimana sistem berperilaku saat koneksi jelek. Sekarang saya selalu menguji fitur jaringan dalam kondisi jaringan yang buruk, bukan cuma yang ideal.",
+        "Sistem yang baik bukan soal berhasil dalam kondisi ideal — tapi bagaimana ia berperilaku dalam kondisi terburuknya. Sekarang saya selalu menguji dalam kondisi jaringan yang buruk, bukan cuma yang ideal.",
     },
     stack: ["Flutter", "Dart", "Riverpod", "WebSocket", "GO Router"],
     metrics: [

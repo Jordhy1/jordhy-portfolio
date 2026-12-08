@@ -9,7 +9,7 @@ export default function Skills() {
           Bab 03 — Bekal yang didapat
         </p>
         <h2 className="mt-3 max-w-2xl font-serif text-3xl font-semibold tracking-tight text-text sm:text-5xl">
-          Skill sebelum lawan sesudah.
+          Sebelum berangkat, sesudah tiba.
         </h2>
         <p className="mt-4 max-w-xl text-sm leading-relaxed text-muted sm:text-base">
           Bukan persentase — tidak ada cara jujur mengukur skill dalam angka.

@@ -10,7 +10,7 @@ export const skillDiff: DiffFile[] = [
     file: "peran.md",
     context: [],
     removed: ["Backend-oriented — logika, database, API; frontend seadanya yang penting jalan"],
-    added: ["Fullstack production — database, API, tampilan, test, sampai rilis"],
+    added: ["Fullstack developer — database, API, tampilan, test, sampai rilis"],
   },
   {
     file: "web.md",

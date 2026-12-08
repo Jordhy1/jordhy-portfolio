@@ -12,9 +12,9 @@ export default function About() {
         </h2>
       </Reveal>
 
-      <div className="mt-10 grid gap-10 lg:grid-cols-5 lg:items-center lg:gap-14">
+      <div className="mt-10 grid gap-10 lg:grid-cols-5 lg:gap-14">
         <Reveal className="lg:col-span-3">
-          <div className="space-y-5 text-sm leading-relaxed text-muted sm:text-base">
+          <div className="flex h-full flex-col justify-between gap-5 text-sm leading-relaxed text-muted sm:text-base">
             <p>
               Saya mahasiswa D4 Sistem Informasi Kota Cerdas di Politeknik
               Indramayu. Perjalanan ke programming tidak dimulai dari kelas atau
@@ -39,7 +39,7 @@ export default function About() {
         </Reveal>
 
         <Reveal className="lg:col-span-2">
-          <aside className="rounded-2xl border border-border bg-surface p-5 sm:p-6">
+          <aside className="h-full rounded-2xl border border-border bg-surface p-5 sm:p-6">
             <p className="text-sm font-semibold text-accent2">
               Data lapangan
             </p>

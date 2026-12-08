@@ -128,19 +128,9 @@ function Entry({ project, flip }: { project: CaseStudyType; flip: boolean }) {
           <p className="mt-2 text-sm leading-relaxed text-text">{project.problem}</p>
         </div>
 
-        <div className="mt-5">
-          <p className="font-mono text-xs uppercase tracking-wider text-accent-readable">
-            Peran — {project.role}
-          </p>
-          <ul className="mt-3 space-y-2">
-            {project.built.map((item) => (
-              <li key={item} className="flex gap-2.5 text-sm leading-relaxed text-muted">
-                <span aria-hidden="true" className="mt-[0.45rem] h-1 w-1 shrink-0 rotate-45 bg-accent2" />
-                {item}
-              </li>
-            ))}
-          </ul>
-        </div>
+        <p className="mt-5 font-mono text-xs uppercase tracking-wider text-accent-readable">
+          Peran — {project.role}
+        </p>
 
         {/* catatan kegagalan */}
         <div className="mt-6 rounded-lg border border-border border-l-2 border-l-accent2 bg-surface p-4 sm:p-5">

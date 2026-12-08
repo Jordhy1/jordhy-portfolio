@@ -6,7 +6,6 @@ export type CaseStudy = {
   period: string;
   role: string;
   problem: string;
-  built: string[];
   failure: {
     title: string;
     story: string;
@@ -37,16 +36,6 @@ export const internshipProjects: CaseStudy[] = [
     role: "Full-stack developer, end-to-end",
     problem:
       "Perusahaan membutuhkan platform psikotes online yang bisa dipakai dua model sekaligus: peserta mandiri (B2C) yang membeli dan mengerjakan tes sendiri, dan peserta korporat (B2B) yang ujiannya diawasi proctor. Sistem harus menangani pembayaran, scoring empat instrumen psikologi, sampai laporan PDF — tanpa tim QA khusus.",
-    built: [
-      "Exam engine: autosave jawaban, timer, flagging soal, navigasi keyboard",
-      "Scoring 4 instrumen: DISC, MBTI, PAPI Kostick, CFIT",
-      "Laporan PDF otomatis dengan tiering hasil (trial/gratis/berbayar)",
-      "Payment gateway Duitku, kode redeem, voucher",
-      "Integrasi WhatsApp untuk OTP, invoice, dan pengingat",
-      "Kamera proctoring untuk peserta korporat",
-      "Redis waiting room untuk admission control saat beban tinggi",
-      "117 test ditambahkan dalam satu hari untuk area yang belum teruji",
-    ],
     failure: {
       title: "Implementasi salah karena berasumsi",
       story:
@@ -92,14 +81,6 @@ export const internshipProjects: CaseStudy[] = [
     role: "Mobile developer — Flutter, dari nol",
     problem:
       "Tim layanan pelanggan membutuhkan satu kotak masuk bersama untuk banyak akun WhatsApp — beberapa agen membalas pesan dari perangkat masing-masing tanpa bentrok. Masalah pribadinya: saya dilempar ke proyek ini di minggu kedua Agustus tanpa pernah menulis satu baris Flutter pun sebelumnya.",
-    built: [
-      "Aplikasi mobile Flutter + Riverpod dari nol",
-      "Autentikasi multi-akun dengan pemilihan akun",
-      "Chat list dan chat room dengan sinkronisasi real-time",
-      "Pesan suara ala WhatsApp",
-      "Rebrand lengkap: nama, logo, dan maskot",
-      "Panduan pengguna dengan screenshot yang di-generate otomatis",
-    ],
     failure: {
       title: "Berhasil di kantor, gagal di dunia nyata",
       story:

@@ -5,11 +5,11 @@ export default function Skills() {
   return (
     <section id="skill" className="mx-auto mt-28 max-w-7xl px-6 sm:mt-36">
       <Reveal>
-        <p className="font-mono text-xs uppercase tracking-wider text-accent-readable">
+        <p className="text-sm font-semibold text-accent-readable">
           Bab 03 — Perbekalan
         </p>
         <h2 className="mt-3 max-w-2xl font-serif text-3xl font-semibold tracking-tight text-text sm:text-5xl">
-          Sebelum berangkat, sesudah tiba.
+          Sebelum berangkat, <span className="marker">sesudah tiba</span>.
         </h2>
         <p className="mt-4 max-w-xl text-sm leading-relaxed text-muted sm:text-base">
           Bukan persentase — tidak ada cara jujur mengukur skill dalam angka.
@@ -19,8 +19,8 @@ export default function Skills() {
       </Reveal>
 
       <Reveal>
-        <div className="mt-10 overflow-hidden rounded-xl border border-border bg-surface">
-          <div className="hidden grid-cols-[9rem_1fr_1fr] gap-8 border-b border-border bg-surface2 px-6 py-3 font-mono text-xs uppercase tracking-wider text-muted md:grid">
+        <div className="mt-10 overflow-hidden rounded-2xl border border-border bg-surface">
+          <div className="hidden grid-cols-[9rem_1fr_1fr] gap-8 border-b border-border bg-surface2 px-6 py-3 text-sm font-semibold text-muted md:grid">
             <span>Area</span>
             <span>Berangkat — 01 Jul</span>
             <span className="text-accent-readable">Tiba — 12 Des</span>
@@ -32,7 +32,7 @@ export default function Skills() {
                 <h3 className="font-serif text-lg font-semibold tracking-tight text-text">{s.area}</h3>
 
                 <div>
-                  <p className="mb-2 font-mono text-xs uppercase tracking-wider text-muted md:hidden">
+                  <p className="mb-2 text-sm font-semibold text-muted md:hidden">
                     Berangkat — 01 Jul
                   </p>
                   <ul className="space-y-2">
@@ -43,7 +43,7 @@ export default function Skills() {
                 </div>
 
                 <div className="md:border-l md:border-border md:pl-8">
-                  <p className="mb-2 font-mono text-xs uppercase tracking-wider text-accent-readable md:hidden">
+                  <p className="mb-2 text-sm font-semibold text-accent-readable md:hidden">
                     Tiba — 12 Des
                   </p>
                   <ul className="space-y-2">

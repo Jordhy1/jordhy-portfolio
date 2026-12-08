@@ -64,7 +64,7 @@ export default function Navbar() {
         {/* Logo */}
         <Link
           href="/"
-          className="font-mono text-sm font-bold tracking-tight text-text"
+          className="font-serif text-lg font-semibold tracking-tight text-text"
           aria-label="Jordhy.dev, ke beranda"
         >
           jordhy<span className="text-accent-readable">.dev</span>
@@ -80,7 +80,7 @@ export default function Navbar() {
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className={`rounded-md px-3 py-2 text-sm transition-colors ${
+                    className={`rounded-lg px-3 py-2 text-sm transition-colors ${
                       link.href === "/resume"
                         ? "inline-flex items-center gap-1.5 border border-border2 px-3 py-1.5 font-medium text-text hover:border-accent-readable hover:text-accent-readable"
                         : isActive
@@ -108,7 +108,7 @@ export default function Navbar() {
             aria-label={menuOpen ? "Tutup menu navigasi" : "Buka menu navigasi"}
             aria-expanded={menuOpen}
             aria-controls="mobile-navigation"
-            className="flex h-9 w-9 items-center justify-center rounded-lg border border-border text-muted transition-colors hover:text-text"
+            className="flex h-9 w-9 items-center justify-center rounded-xl border border-border text-muted transition-colors hover:text-text"
           >
             {menuOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
           </button>
@@ -127,7 +127,7 @@ export default function Navbar() {
                   <Link
                     href={link.href}
                     onClick={() => setMenuOpen(false)}
-                    className={`block rounded-md px-3 py-3 text-sm transition-colors ${
+                    className={`block rounded-lg px-3 py-3 text-sm transition-colors ${
                       link.href === "/resume"
                         ? "inline-flex items-center gap-1.5 border border-border2 px-3 font-medium text-text hover:border-accent-readable hover:text-accent-readable"
                         : isActive

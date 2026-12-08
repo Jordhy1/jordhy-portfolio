@@ -6,11 +6,11 @@ export default function Journey() {
   return (
     <section id="perjalanan" className="mx-auto mt-28 max-w-7xl px-6 sm:mt-36">
       <Reveal>
-        <p className="font-mono text-xs uppercase tracking-wider text-accent-readable">
+        <p className="text-sm font-semibold text-accent-readable">
           Bab 02 — Perjalanan magang
         </p>
         <h2 className="mt-3 max-w-2xl font-serif text-3xl font-semibold tracking-tight text-text sm:text-5xl">
-          23 minggu, lima fase, satu rute.
+          23 minggu, lima fase, <span className="marker">satu rute</span>.
         </h2>
         <p className="mt-4 max-w-xl text-sm leading-relaxed text-muted sm:text-base">
           Diringkas dari catatan bulanan yang memang saya tulis selama magang —
@@ -33,7 +33,7 @@ export default function Journey() {
             className="absolute left-[0.3125rem] top-1 h-3 w-3 rounded-full border-2 border-accent bg-bg lg:left-1/2 lg:-translate-x-1/2"
           />
           <div className="lg:mx-auto lg:w-fit lg:text-center">
-            <p className="font-mono text-xs uppercase tracking-widest text-accent2">
+            <p className="text-sm font-semibold text-accent2">
               Titik berangkat — 01 Jul 2026 · Indramayu → Tangerang
             </p>
           </div>
@@ -52,12 +52,12 @@ export default function Journey() {
                     className="absolute left-[0.4375rem] top-1.5 h-2.5 w-2.5 rotate-45 border-2 border-accent2 bg-bg lg:left-1/2 lg:-translate-x-1/2"
                   />
                   <div className={left ? "" : "lg:col-start-2"}>
-                    <div className="rounded-xl border border-border bg-surface p-5 sm:p-6">
+                    <div className="rounded-2xl border border-border bg-surface p-5 sm:p-6">
                       <div className="flex flex-wrap items-baseline justify-between gap-2">
-                        <p className="font-mono text-xs uppercase tracking-wider text-accent2">
+                        <p className="text-sm font-semibold text-accent2">
                           {wp.month} · {wp.period}
                         </p>
-                        <p className="font-mono text-xs uppercase tracking-wider text-muted">
+                        <p className="text-sm font-semibold text-muted">
                           Fase — {wp.phase}
                         </p>
                       </div>
@@ -88,7 +88,7 @@ export default function Journey() {
             className="absolute left-[0.3125rem] top-[3.25rem] h-3 w-3 rotate-45 border-2 border-accent2 bg-accent2 lg:left-1/2 lg:-translate-x-1/2"
           />
           <div className="lg:mx-auto lg:w-fit lg:text-center">
-            <p className="font-mono text-xs uppercase tracking-widest text-accent2">
+            <p className="text-sm font-semibold text-accent2">
               Tiba — 12 Des 2026 · 23 minggu kemudian
             </p>
           </div>

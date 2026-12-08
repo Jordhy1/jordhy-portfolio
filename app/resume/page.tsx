@@ -46,7 +46,7 @@ const education: Entry[] = [
 function Timeline({ entries, label }: { entries: Entry[]; label: string }) {
   return (
     <>
-      <h2 className="mt-14 font-mono text-xs uppercase tracking-wider text-accent2 first:mt-0">
+      <h2 className="mt-14 text-sm font-semibold text-accent2 first:mt-0">
         {label}
       </h2>
       <div className="relative mt-6 space-y-8 border-l-2 border-border pl-8">
@@ -56,7 +56,7 @@ function Timeline({ entries, label }: { entries: Entry[]; label: string }) {
               <span className="absolute -left-[41px] top-1.5 flex h-5 w-5 items-center justify-center rounded-full border-2 border-accent bg-bg">
                 <span className="h-1.5 w-1.5 rounded-full bg-accent" />
               </span>
-              <article className="rounded-xl border border-border bg-surface p-6">
+              <article className="rounded-2xl border border-border bg-surface p-6">
                 <div className="flex flex-wrap items-start justify-between gap-3">
                   <div>
                     <h3 className="font-serif text-lg font-semibold text-text">{entry.title}</h3>
@@ -65,7 +65,7 @@ function Timeline({ entries, label }: { entries: Entry[]; label: string }) {
                       {entry.location}
                     </p>
                   </div>
-                  <span className="inline-flex items-center gap-1.5 rounded-md bg-surface2 px-3 py-1.5 font-mono text-xs text-muted">
+                  <span className="inline-flex items-center gap-1.5 rounded-lg bg-surface2 px-3 py-1.5 text-xs text-muted">
                     <Calendar className="h-3.5 w-3.5" />
                     {entry.period}
                   </span>
@@ -91,7 +91,7 @@ export default function ResumePage() {
   return (
     <div className="mx-auto max-w-7xl px-6 pb-24 pt-32">
       <Reveal>
-        <p className="font-mono text-xs uppercase tracking-wider text-accent-readable">Resume</p>
+        <p className="text-sm font-semibold text-accent-readable">Resume</p>
         <h1 className="mt-3 font-serif text-4xl font-semibold tracking-tight text-text sm:text-5xl">
           Pengalaman &amp; pendidikan.
         </h1>

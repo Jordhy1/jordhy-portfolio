@@ -29,16 +29,16 @@ const socialLinks = [
 ];
 
 const inputClass =
-  "w-full rounded-lg border border-border bg-surface px-4 py-3 text-sm text-text placeholder:text-muted/60 outline-none transition-colors focus:border-accent";
+  "w-full rounded-xl border border-border bg-surface px-4 py-3 text-sm text-text placeholder:text-muted/60 outline-none transition-colors focus:border-accent";
 
 export default function Contact() {
   return (
     <section id="contact" className="mx-auto max-w-7xl px-6 py-24">
       {/* Section header */}
       <div className=" mb-12">
-        <p className="font-mono text-xs uppercase tracking-wider text-accent-readable">Bab 05 — Kontak</p>
+        <p className="text-sm font-semibold text-accent-readable">Bab 05 — Kontak</p>
         <h2 className="mt-2 text-3xl font-bold tracking-tight text-text sm:text-4xl">
-          Mari berdiskusi.
+          Mari <span className="marker">berdiskusi</span>.
         </h2>
       </div>
 
@@ -51,7 +51,7 @@ export default function Contact() {
 
           <a
             href="mailto:jordhyrifkypratama17@gmail.com"
-            className="mt-6 inline-flex items-center gap-2 font-mono text-sm text-accent transition-opacity hover:opacity-80"
+            className="mt-6 inline-flex items-center gap-2 text-sm text-accent transition-opacity hover:opacity-80"
           >
             <Mail className="h-4 w-4" />
             jordhyrifkypratama17@gmail.com
@@ -64,14 +64,14 @@ export default function Contact() {
                   href={url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group flex items-center gap-4 rounded-lg border border-border bg-surface px-4 py-3 transition-colors hover:border-accent"
+                  className="group flex items-center gap-4 rounded-xl border border-border bg-surface px-4 py-3 transition-colors hover:border-accent"
                 >
                   <Icon className="h-5 w-5 text-muted transition-colors group-hover:text-accent" />
                   <span className="flex-1">
                     <span className="block text-sm font-medium text-text">
                       {name}
                     </span>
-                    <span className="block font-mono text-xs text-muted">
+                    <span className="block text-xs text-muted">
                       {handle}
                     </span>
                   </span>
@@ -91,7 +91,7 @@ export default function Contact() {
           <div className="space-y-1.5">
             <label
               htmlFor="name"
-              className="font-mono text-xs uppercase tracking-wider text-muted"
+              className="text-sm font-semibold text-muted"
             >Nama</label>
             <input
               id="name"
@@ -105,7 +105,7 @@ export default function Contact() {
           <div className="space-y-1.5">
             <label
               htmlFor="email"
-              className="font-mono text-xs uppercase tracking-wider text-muted"
+              className="text-sm font-semibold text-muted"
             >
               Email
             </label>
@@ -121,7 +121,7 @@ export default function Contact() {
           <div className="space-y-1.5">
             <label
               htmlFor="message"
-              className="font-mono text-xs uppercase tracking-wider text-muted"
+              className="text-sm font-semibold text-muted"
             >Pesan</label>
             <textarea
               id="message"
@@ -134,7 +134,7 @@ export default function Contact() {
           </div>
           <button
             type="submit"
-            className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-white transition-opacity hover:opacity-90 dark:text-black"
+            className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-accent px-5 py-3 text-sm font-semibold text-white transition-opacity hover:opacity-90 dark:text-black"
           >Kirim Pesan<Send className="h-4 w-4" />
           </button>
         </form>

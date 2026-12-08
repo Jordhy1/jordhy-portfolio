@@ -4,11 +4,11 @@ export default function About() {
   return (
     <section id="tentang" className="mx-auto mt-28 max-w-7xl px-6 sm:mt-36">
       <Reveal>
-        <p className="font-mono text-xs uppercase tracking-wider text-accent-readable">
+        <p className="text-sm font-semibold text-accent-readable">
           Bab 04 — Tentang saya
         </p>
         <h2 className="mt-3 max-w-2xl font-serif text-3xl font-semibold tracking-tight text-text sm:text-5xl">
-          Bermula dari kalkulator profit game.
+          Bermula dari <span className="marker">kalkulator profit game</span>.
         </h2>
       </Reveal>
 
@@ -39,8 +39,8 @@ export default function About() {
         </Reveal>
 
         <Reveal className="lg:col-span-2">
-          <aside className="rounded-xl border border-border bg-surface p-5 sm:p-6">
-            <p className="font-mono text-xs uppercase tracking-wider text-accent2">
+          <aside className="rounded-2xl border border-border bg-surface p-5 sm:p-6">
+            <p className="text-sm font-semibold text-accent2">
               Data lapangan
             </p>
             <dl className="mt-4 space-y-4">
@@ -52,7 +52,7 @@ export default function About() {
                 ["Status", "Terbuka untuk junior role & freelance"],
               ].map(([term, value]) => (
                 <div key={term} className="border-b border-border pb-3 last:border-0 last:pb-0">
-                  <dt className="font-mono text-xs uppercase tracking-wider text-muted">{term}</dt>
+                  <dt className="text-sm font-semibold text-muted">{term}</dt>
                   <dd className="mt-1 text-sm leading-relaxed text-text">{value}</dd>
                 </div>
               ))}

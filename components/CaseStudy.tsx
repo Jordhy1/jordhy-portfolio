@@ -88,8 +88,26 @@ function Entry({ project, flip }: { project: CaseStudyType; flip: boolean }) {
     <article className="grid gap-10 lg:grid-cols-2 lg:gap-14">
       {/* visual — sticky di desktop supaya mengisi ruang saat konten panjang */}
       <div className={flip ? "lg:order-2" : ""}>
-        <div className="lg:sticky lg:top-24">
+        <div className="space-y-6 lg:sticky lg:top-24">
           <VisualFrame visual={project.visual} title={project.title} />
+          {project.extraVisual && (
+            <figure>
+              <div className="overflow-hidden rounded-xl border border-border bg-surface shadow-sm">
+                <div className="relative aspect-[16/9] bg-surface2">
+                  <Image
+                    src={project.extraVisual.src}
+                    alt={project.extraVisual.alt}
+                    fill
+                    sizes="(min-width: 1024px) 45vw, 90vw"
+                    className="object-cover object-top"
+                  />
+                </div>
+              </div>
+              <figcaption className="mt-3 text-center font-mono text-[0.65rem] tracking-wide text-muted">
+                {project.extraVisual.caption}
+              </figcaption>
+            </figure>
+          )}
         </div>
       </div>
 

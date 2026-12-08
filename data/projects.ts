@@ -20,6 +20,11 @@ export type CaseStudy = {
     alt: string;
     caption: string;
   };
+  extraVisual?: {
+    src: string;
+    alt: string;
+    caption: string;
+  };
 };
 
 export const internshipProjects: CaseStudy[] = [
@@ -68,9 +73,14 @@ export const internshipProjects: CaseStudy[] = [
     ],
     visual: {
       frame: "browser",
-      src: null,
-      alt: "Tampilan halaman ujian PsikoTest sisi peserta",
-      caption: "[ISI — screenshot layar peserta, data dummy]",
+      src: "/projects/psikotest-exam.png",
+      alt: "Antarmuka pengerjaan tes PsikoTest: timer, navigasi 90 soal per blok, dan shortcut keyboard — environment lokal dengan data uji",
+      caption: "DOK.02 — exam engine, environment lokal + data uji",
+    },
+    extraVisual: {
+      src: "/projects/psikotest-home.png",
+      alt: "Halaman landing publik PsikoTest dengan penawaran trial gratis 3 menit",
+      caption: "DOK.03 — landing publik",
     },
   },
   {
@@ -107,7 +117,7 @@ export const internshipProjects: CaseStudy[] = [
       frame: "phone",
       src: "/projects/chatxpress-login.png",
       alt: "Layar login ChatXpress dengan badge MOCK — environment data palsu",
-      caption: "DOK.02 — layar login, environment mock",
+      caption: "DOK.04 — layar login, environment mock",
     },
   },
 ];

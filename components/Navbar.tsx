@@ -7,7 +7,8 @@ import ThemeToggle from "./ThemeToggle";
 
 const navLinks = [
   { href: "/#proyek-magang", label: "Proyek" },
-  { href: "/#about", label: "Tentang" },
+  { href: "/#perjalanan", label: "Perjalanan" },
+  { href: "/#tentang", label: "Tentang" },
   { href: "/resume", label: "Resume" },
   { href: "/#contact", label: "Kontak" },
 ];
@@ -19,7 +20,7 @@ export default function Navbar() {
   const [scrollProgress, setScrollProgress] = useState(0);
 
   useEffect(() => {
-    const sectionIds = ["proyek-magang", "about", "contact"];
+    const sectionIds = ["proyek-magang", "perjalanan", "skill", "tentang", "contact"];
     const handleScroll = () => {
       setScrolled(window.scrollY > 20);
       const scrollableHeight = document.documentElement.scrollHeight - window.innerHeight;

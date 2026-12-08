@@ -1,36 +1,47 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portfolio — Jordhy Rifky Pratama
 
-## Getting Started
+Logbook ekspedisi magang: 23 minggu di PT Beone Optima Solusi (Jul — Des 2026),
+membangun dua sistem production — platform psikotes online (PsikoTest) dan
+aplikasi shared inbox WhatsApp (ChatXpress).
 
-First, run the development server:
+## Menjalankan lokal
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run build && npm run start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Struktur konten
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Semua konten ada di file data — edit tanpa menyentuh komponen:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| File | Isi |
+|---|---|
+| `data/projects.ts` | Case study proyek magang + arsip proyek lama |
+| `data/journal.ts` | Jurnal perjalanan magang per fase/bulan |
+| `data/skills.ts` | Skill sebelum vs sesudah magang |
 
-## Learn More
+Konten yang belum final ditandai `[ISI — ...]` — cari marker itu sebelum deploy.
 
-To learn more about Next.js, take a look at the following resources:
+## Kredit aset
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Aset | Sumber | Lisensi/hak |
+|---|---|---|
+| `public/Jordhy PICT.png` | Foto formal milik Jordhy Rifky Pratama | Hak pribadi |
+| `public/projects/chatxpress-login.png` | Screenshot environment MOCK dari sistem panduan pengguna ChatXpress yang dibuat sendiri — tidak memuat data pengguna/internal | Dipakai dengan batasan: hanya layar non-admin, data palsu |
+| Font Fraunces | Google Fonts (via next/font) | OFL |
+| Font Plus Jakarta Sans | Google Fonts (via next/font) | OFL — buatan Indonesia, juga dipakai di PsikoTest |
+| Font JetBrains Mono | Google Fonts (via next/font) | OFL |
+| Ikon | lucide-react | ISC |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Batasan kerahasiaan
 
-## Deploy on Vercel
+Tidak ada screenshot area admin/internal, data peserta/pengguna, URL internal,
+atau informasi infrastruktur perusahaan. Cerita kegagalan sengaja
+diabstraksikan dari detail teknis internal produk.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Teknis
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Next.js 16 + Tailwind CSS v4. Mode gelap/terang, prefers-reduced-motion
+dihormati, target Lighthouse Performance + Accessibility 90+.

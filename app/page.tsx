@@ -1,5 +1,8 @@
 import Hero from "@/components/Hero";
 import CaseStudy from "@/components/CaseStudy";
+import Journey from "@/components/Journey";
+import Skills from "@/components/Skills";
+import Archive from "@/components/Archive";
 import About from "@/components/About";
 import Contact from "@/components/Contact";
 import HiddenLog from "@/components/HiddenLog";
@@ -9,7 +12,10 @@ export default function Home() {
     <>
       <Hero />
       <CaseStudy />
+      <Journey />
+      <Skills />
       <About />
+      <Archive />
       <Contact />
 
       {/* Footer */}

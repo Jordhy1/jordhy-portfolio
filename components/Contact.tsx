@@ -36,9 +36,9 @@ export default function Contact() {
     <section id="contact" className="mx-auto max-w-7xl px-6 py-24">
       {/* Section header */}
       <div className=" mb-12">
-        <p className="font-mono text-sm text-accent">03. Contact</p>
+        <p className="font-mono text-xs uppercase tracking-wider text-accent-readable">Bab 05 — Kontak</p>
         <h2 className="mt-2 text-3xl font-bold tracking-tight text-text sm:text-4xl">
-          Let&apos;s build something great
+          Mari berdiskusi.
         </h2>
       </div>
 
@@ -46,9 +46,7 @@ export default function Contact() {
         {/* Left — info + socials */}
         <div className="">
           <p className="leading-relaxed text-muted">
-            I&apos;m open to opportunities where I can contribute as a full-stack
-            developer. If you&apos;re a recruiter or part of a team building useful
-            web products, feel free to reach out.
+            Terbuka untuk kesempatan sebagai full-stack developer — junior role, freelance, maupun kolaborasi. Kalau kamu recruiter atau bagian dari tim yang membangun produk berguna, silakan hubungi — jalur tercepat WhatsApp atau email.
           </p>
 
           <a
@@ -94,14 +92,12 @@ export default function Contact() {
             <label
               htmlFor="name"
               className="font-mono text-xs uppercase tracking-wider text-muted"
-            >
-              Name
-            </label>
+            >Nama</label>
             <input
               id="name"
               type="text"
               name="name"
-              placeholder="Your name"
+              placeholder="Nama kamu"
               required
               className={inputClass}
             />
@@ -117,7 +113,7 @@ export default function Contact() {
               id="email"
               type="email"
               name="email"
-              placeholder="you@example.com"
+              placeholder="nama@email.com"
               required
               className={inputClass}
             />
@@ -126,13 +122,11 @@ export default function Contact() {
             <label
               htmlFor="message"
               className="font-mono text-xs uppercase tracking-wider text-muted"
-            >
-              Message
-            </label>
+            >Pesan</label>
             <textarea
               id="message"
               name="message"
-              placeholder="Tell me what you want to build..."
+              placeholder="Ceritakan kebutuhan atau kesempatannya..."
               required
               rows={5}
               className={`${inputClass} min-h-32 resize-y`}
@@ -141,9 +135,7 @@ export default function Contact() {
           <button
             type="submit"
             className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-white transition-opacity hover:opacity-90 dark:text-black"
-          >
-            Send Message
-            <Send className="h-4 w-4" />
+          >Kirim Pesan<Send className="h-4 w-4" />
           </button>
         </form>
       </div>

@@ -111,3 +111,37 @@ export const internshipProjects: CaseStudy[] = [
     },
   },
 ];
+
+export type ArchiveProject = {
+  title: string;
+  year: string;
+  desc: string;
+  tags: string[];
+  demo?: string;
+  github?: string;
+};
+
+export const archiveProjects: ArchiveProject[] = [
+  {
+    title: "Sistem Pengaduan Masyarakat Desa Lajer",
+    year: "sebelum magang",
+    desc: "Web untuk warga Desa Lajer menyampaikan keluhan dan aspirasi ke perangkat desa secara online.",
+    tags: ["Laravel", "Tailwind CSS", "MySQL"],
+    github: "https://github.com/Jordhy1/pengaduan-desa-lajer",
+  },
+  {
+    title: "Sistem Absensi Organisasi",
+    year: "sebelum magang",
+    desc: "Absensi berbasis QR Code untuk organisasi mahasiswa — multi-organisasi dengan peran admin dan anggota.",
+    tags: ["Next.js", "TypeScript", "Prisma", "NextAuth"],
+    github: "https://github.com/Jordhy1/absensi-organisasi",
+  },
+  {
+    title: "Sistem Peringatan Dini Banjir",
+    year: "sebelum magang",
+    desc: "Monitoring dan penyampaian informasi kondisi banjir secara cepat — satu-satunya yang punya demo live.",
+    tags: ["Next.js", "React", "Supabase", "Vercel"],
+    demo: "https://sistem-peringtan-dini-banjir.vercel.app/",
+    github: "https://github.com/Jordhy1/Sistem-peringtan-dini-banjir",
+  },
+];

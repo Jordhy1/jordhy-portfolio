@@ -7,11 +7,11 @@
    light: text/bg 16.4:1 · accent/bg 6.7:1 · accent2/bg 6.8:1
    dark:  text/bg 15.2:1 · accent/bg 10.7:1 · accent2/bg 8.3:1 */
 :root {
-  --bg: #fafafa;
+  --bg: #fbfaf7;
   --surface: #ffffff;
-  --surface2: #f4f4f5;
-  --border: #e5e5e5;
-  --border2: #d4d4d4;
+  --surface2: #f4f2ec;
+  --border: #e7e3d9;
+  --border2: #d8d2c3;
   --text: #171717;
   --muted: #57534e;
   --accent: #166534;
@@ -28,10 +28,10 @@
   --border2: #333333;
   --text: #fafafa;
   --muted: #a3a3a3;
-  --accent: #4ade80;
-  --accent-readable: #4ade80;
-  --accent2: #4ade80;
-  --accent-soft: rgba(74, 222, 128, 0.09);
+  --accent: #22c55e;
+  --accent-readable: #22c55e;
+  --accent2: #22c55e;
+  --accent-soft: rgba(34, 197, 94, 0.1);
 }
 
 @theme inline {

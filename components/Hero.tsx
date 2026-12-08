@@ -22,10 +22,10 @@ const socials = [
 
 export default function Hero() {
   return (
-    <section className="mx-auto mt-24 max-w-7xl px-6">
-      <div className="grid gap-12 lg:grid-cols-[1.2fr_1fr] lg:items-center">
+    <section className="mx-auto mt-20 max-w-7xl px-6 sm:mt-24">
+      <div className="grid gap-6 lg:grid-cols-[1.25fr_1fr] lg:items-center lg:gap-8">
         {/* Left — intro */}
-        <div className="relative z-10 flex w-full flex-col justify-center py-8 sm:py-12">
+        <div className="relative z-10 flex w-full flex-col justify-center py-4 sm:py-8">
           {/* Logbook label */}
           <div className="mb-6 inline-flex w-fit items-center gap-2 rounded-full border border-border bg-surface px-3 py-1.5">
             <span className="relative flex h-2 w-2">
@@ -33,11 +33,11 @@ export default function Hero() {
               <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
             </span>
             <span className="font-mono text-xs text-muted">
-              LOGBOOK MAGANG · PT BEONE OPTIMA SOLUSI · 01 JUL — 12 DES 2026
+              LOGBOOK MAGANG · <span className="hidden sm:inline">PT BEONE OPTIMA SOLUSI · </span>01 JUL — 12 DES 2026
             </span>
           </div>
 
-          <h1 className="font-serif text-5xl font-semibold leading-[1.05] tracking-tight text-text sm:text-6xl">
+          <h1 className="font-serif text-5xl font-semibold leading-[1.02] tracking-tight text-text sm:text-6xl lg:text-7xl">
             Jordhy Rifky
             <br />
             Pratama<span className="text-accent2">.</span>
@@ -58,7 +58,7 @@ export default function Hero() {
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <a
               href="#proyek-magang"
-              className="inline-flex items-center gap-2 rounded-lg bg-accent px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-accent/25 transition-all hover:opacity-90 dark:text-black"
+              className="inline-flex items-center gap-2 rounded-lg bg-accent px-5 py-2.5 text-sm font-semibold text-white transition-all hover:opacity-90 dark:text-black"
             >
               Lihat Proyek Magang
               <ArrowDown className="h-4 w-4" />
@@ -95,11 +95,11 @@ export default function Hero() {
         </div>
 
         {/* Right — foto dokumentasi lapangan */}
-        <div className="relative flex items-center justify-center p-0 lg:p-8">
-          <figure className="w-full max-w-sm">
-            <div className="mb-2 flex items-center justify-between font-mono text-[0.65rem] tracking-wide text-muted">
+        <div className="relative order-first flex items-center justify-start p-0 lg:order-none lg:justify-center lg:p-8">
+          <figure className="w-full max-w-[11rem] sm:max-w-xs lg:max-w-sm">
+            <div className="mb-2 flex items-center justify-between font-mono text-xs tracking-wide text-muted">
               <span>6.23°LS — 106.67°BT</span>
-              <span>TANGERANG, BANTEN</span>
+              <span className="hidden sm:inline">TANGERANG, BANTEN</span>
             </div>
             <div className="rounded-xl border border-border bg-surface p-2.5 shadow-sm">
               <div className="relative aspect-[4/5] overflow-hidden rounded-lg">
@@ -113,9 +113,9 @@ export default function Hero() {
                 />
               </div>
             </div>
-            <figcaption className="mt-2 flex items-center justify-between font-mono text-[0.65rem] tracking-wide text-muted">
-              <span>DOK.01 — JORDHY RIFKY PRATAMA</span>
-              <span>EKSPEDISI 2026</span>
+            <figcaption className="mt-2 flex items-center justify-between font-mono text-xs tracking-wide text-muted">
+              <span>DOK.01<span className="hidden sm:inline"> — JORDHY RIFKY PRATAMA</span></span>
+              <span className="hidden sm:inline">EKSPEDISI 2026</span>
             </figcaption>
           </figure>
         </div>

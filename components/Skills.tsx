@@ -32,7 +32,7 @@ export default function Skills() {
                 <h3 className="font-serif text-lg font-semibold tracking-tight text-text">{s.area}</h3>
 
                 <div>
-                  <p className="mb-2 font-mono text-[0.65rem] uppercase tracking-wider text-muted md:hidden">
+                  <p className="mb-2 font-mono text-xs uppercase tracking-wider text-muted md:hidden">
                     Berangkat — 01 Jul
                   </p>
                   <ul className="space-y-2">
@@ -43,7 +43,7 @@ export default function Skills() {
                 </div>
 
                 <div className="md:border-l md:border-border md:pl-8">
-                  <p className="mb-2 font-mono text-[0.65rem] uppercase tracking-wider text-accent-readable md:hidden">
+                  <p className="mb-2 font-mono text-xs uppercase tracking-wider text-accent-readable md:hidden">
                     Tiba — 12 Des
                   </p>
                   <ul className="space-y-2">

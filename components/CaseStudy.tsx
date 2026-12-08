@@ -24,7 +24,7 @@ function VisualFrame({ visual, title }: { visual: CaseStudyType["visual"]; title
           </div>
         </div>
         {visual.src && (
-          <figcaption className="mt-3 text-center font-mono text-[0.65rem] tracking-wide text-muted">
+          <figcaption className="mt-3 text-center font-mono text-xs tracking-wide text-muted">
             {visual.caption}
           </figcaption>
         )}
@@ -40,7 +40,7 @@ function VisualFrame({ visual, title }: { visual: CaseStudyType["visual"]; title
           <span className="h-2.5 w-2.5 rounded-full bg-border2" />
           <span className="h-2.5 w-2.5 rounded-full bg-border2" />
           <span className="h-2.5 w-2.5 rounded-full bg-border2" />
-          <span className="ml-3 font-mono text-[0.65rem] text-muted">
+          <span className="ml-3 font-mono text-xs text-muted">
             {title.toLowerCase()}.local — environment lokal
           </span>
         </div>
@@ -63,7 +63,7 @@ function VisualFrame({ visual, title }: { visual: CaseStudyType["visual"]; title
         </div>
       </div>
       {visual.src && (
-        <figcaption className="mt-3 text-center font-mono text-[0.65rem] tracking-wide text-muted">
+        <figcaption className="mt-3 text-center font-mono text-xs tracking-wide text-muted">
           {visual.caption}
         </figcaption>
       )}
@@ -76,7 +76,7 @@ function WaypointDivider() {
     <div aria-hidden="true" className="my-16 flex items-center gap-4 sm:my-20">
       <span className="h-px flex-1 bg-border" />
       <span className="h-2 w-2 rotate-45 border border-accent2" />
-      <span className="font-mono text-[0.65rem] tracking-widest text-muted">· · ·</span>
+      <span className="font-mono text-xs tracking-widest text-muted">· · ·</span>
       <span className="h-2 w-2 rotate-45 border border-accent2" />
       <span className="h-px flex-1 bg-border" />
     </div>
@@ -103,7 +103,7 @@ function Entry({ project, flip }: { project: CaseStudyType; flip: boolean }) {
                   />
                 </div>
               </div>
-              <figcaption className="mt-3 text-center font-mono text-[0.65rem] tracking-wide text-muted">
+              <figcaption className="mt-3 text-center font-mono text-xs tracking-wide text-muted">
                 {project.extraVisual.caption}
               </figcaption>
             </figure>
@@ -190,7 +190,7 @@ function Entry({ project, flip }: { project: CaseStudyType; flip: boolean }) {
 
 export default function CaseStudy() {
   return (
-    <section id="proyek-magang" className="mx-auto mt-28 max-w-7xl px-6 sm:mt-36">
+    <section id="proyek-magang" className="mx-auto mt-16 max-w-7xl px-6 sm:mt-24">
       <Reveal>
         <p className="font-mono text-xs uppercase tracking-wider text-accent-readable">
           Bab 01 — Proyek selama magang

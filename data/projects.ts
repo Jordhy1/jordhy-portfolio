@@ -6,6 +6,11 @@ export type CaseStudy = {
   period: string;
   role: string;
   problem: string;
+  failure: {
+    title: string;
+    story: string;
+    lesson: string;
+  };
   flow: string[];
   stack: string[];
   metrics: string[];
@@ -39,6 +44,13 @@ export const internshipProjects: CaseStudy[] = [
       "Hasil terskor dan laporan bisa dilihat sesuai tier — trial, gratis, atau berbayar",
       "Untuk korporat: peserta dibuatkan akun oleh perusahaan dan ujiannya diawasi kamera",
     ],
+    failure: {
+      title: "Implementasi salah karena berasumsi",
+      story:
+        "Di salah satu fitur inti, saya menulis logika berdasarkan asumsi tentang bagaimana aturannya bekerja — dan ternyata salah. Kesalahan ini baru ketahuan saat hasilnya diverifikasi terhadap referensi resmi. Saya harus mempelajari ulang dokumentasi metodenya, menulis ulang logika dari nol, lalu memvalidasi ulang seluruhnya.",
+      lesson:
+        "Aturan domain tidak bisa ditebak dari intuisi — harus diverifikasi ke sumber referensinya, dan harus ada test yang membuktikannya benar, bukan cuma membuktikannya jalan.",
+    },
     stack: [
       "Next.js 16",
       "TypeScript",
@@ -82,6 +94,13 @@ export const internshipProjects: CaseStudy[] = [
       "Membalas pesan secara real-time, termasuk pesan suara",
       "Percakapan tersinkron di semua perangkat agen",
     ],
+    failure: {
+      title: "Berhasil di kantor, gagal di dunia nyata",
+      story:
+        "Ada fitur yang bekerja sempurna saat saya uji di koneksi kantor yang stabil — tapi ternyata gagal diam-diam dalam kondisi jaringan nyata yang tidak stabil. Tidak ada error, tidak ada indikasi apa pun di UI; masalahnya baru terasa saat aplikasi dipakai sungguhan.",
+      lesson:
+        "Sistem yang baik bukan soal berhasil dalam kondisi ideal — tapi bagaimana ia berperilaku dalam kondisi terburuknya. Sekarang saya selalu menguji dalam kondisi jaringan yang buruk, bukan cuma yang ideal.",
+    },
     stack: ["Flutter", "Dart", "Riverpod", "WebSocket", "GO Router"],
     metrics: [
       "0 baris Flutter sebelumnya",

@@ -147,6 +147,21 @@ function Entry({ project, flip }: { project: CaseStudyType; flip: boolean }) {
           </ol>
         </div>
 
+        {/* catatan kegagalan */}
+        <div className="mt-6 rounded-lg border border-border border-l-2 border-l-accent2 bg-surface p-4 sm:p-5">
+          <p className="font-mono text-xs uppercase tracking-wider text-accent2">
+            Catatan kegagalan
+          </p>
+          <p className="mt-2 text-sm font-semibold text-text">{project.failure.title}</p>
+          <p className="mt-2 text-sm leading-relaxed text-muted">{project.failure.story}</p>
+          <p className="mt-3 text-sm leading-relaxed text-text">
+            <span className="font-mono text-xs uppercase tracking-wider text-accent-readable">
+              Pelajaran —{" "}
+            </span>
+            {project.failure.lesson}
+          </p>
+        </div>
+
         {/* metrics */}
         <div className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-xs text-muted">
           {project.metrics.map((metric, i) => (

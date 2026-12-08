@@ -27,13 +27,13 @@ export default function Journey() {
         <RouteLine />
 
         {/* titik awal */}
-        <div className="relative pb-10 pl-10 lg:pl-0">
+        <div className="relative pt-4 pb-10 pl-10 lg:pl-0">
           <span
             aria-hidden="true"
-            className="absolute left-[0.3125rem] top-1 h-3 w-3 rounded-full border-2 border-accent bg-bg lg:left-1/2 lg:-translate-x-1/2"
+            className="absolute left-[0.3125rem] top-0 h-3 w-3 rounded-full border-2 border-accent bg-bg lg:left-1/2 lg:-translate-x-1/2"
           />
           <div className="lg:mx-auto lg:w-fit lg:text-center">
-            <p className="text-sm font-semibold text-accent2">
+            <p className="relative z-10 inline-block bg-bg px-2 text-sm font-semibold text-accent2">
               Titik berangkat: 01 Jul 2026 · Indramayu → Tangerang
             </p>
           </div>
@@ -82,13 +82,13 @@ export default function Journey() {
         </div>
 
         {/* titik akhir */}
-        <div className="relative pt-12 pl-10 lg:pl-0">
+        <div className="relative pt-16 pl-10 lg:pl-0">
           <span
             aria-hidden="true"
-            className="absolute left-[0.3125rem] top-[3.25rem] h-3 w-3 rotate-45 border-2 border-accent2 bg-accent2 lg:left-1/2 lg:-translate-x-1/2"
+            className="absolute left-[0.3125rem] top-12 h-3 w-3 rotate-45 border-2 border-accent2 bg-accent2 lg:left-1/2 lg:-translate-x-1/2"
           />
           <div className="lg:mx-auto lg:w-fit lg:text-center">
-            <p className="text-sm font-semibold text-accent2">
+            <p className="relative z-10 inline-block bg-bg px-2 text-sm font-semibold text-accent2">
               Tiba: 12 Des 2026 · 23 minggu kemudian
             </p>
           </div>

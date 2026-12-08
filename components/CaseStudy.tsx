@@ -139,8 +139,8 @@ function Entry({ project, flip }: { project: CaseStudyType; flip: boolean }) {
           </p>
           <ol className="mt-3 space-y-2">
             {project.flow.map((step, i) => (
-              <li key={step} className="flex gap-3 text-sm leading-relaxed text-muted">
-                <span className="font-mono text-xs text-accent2">{String(i + 1).padStart(2, "0")}</span>
+              <li key={step} className="text-sm leading-relaxed text-muted">
+                <span className="mr-2.5 font-mono text-xs text-accent2">{String(i + 1).padStart(2, "0")}</span>
                 {step}
               </li>
             ))}

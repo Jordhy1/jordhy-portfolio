@@ -1,5 +1,5 @@
 import { ArrowUpRight, Mail, Send } from "lucide-react";
-import { GithubIcon, InstagramIcon, WhatsappIcon } from "./icons";
+import { GithubIcon, InstagramIcon, LinkedinIcon, WhatsappIcon } from "./icons";
 
 const socialLinks = [
   {
@@ -7,6 +7,12 @@ const socialLinks = [
     handle: "Jordhy1",
     url: "https://github.com/Jordhy1",
     icon: GithubIcon,
+  },
+  {
+    name: "LinkedIn",
+    handle: "Jordhy Rifky Pratama",
+    url: "https://www.linkedin.com/in/jordhy-rifky-pratama-858745380/",
+    icon: LinkedinIcon,
   },
   {
     name: "WhatsApp",
@@ -27,7 +33,7 @@ const inputClass =
 
 export default function Contact() {
   return (
-    <section id="contact" className="mx-auto max-w-5xl px-6 py-24">
+    <section id="contact" className="mx-auto max-w-7xl px-6 py-24">
       {/* Section header */}
       <div className="fade-up mb-12">
         <p className="font-mono text-sm text-accent">03. Contact</p>
@@ -40,9 +46,9 @@ export default function Contact() {
         {/* Left — info + socials */}
         <div className="fade-up">
           <p className="leading-relaxed text-muted">
-            I&apos;m currently open to internship opportunities. If you&apos;re a
-            recruiter or part of a team looking for a dedicated web developer,
-            feel free to reach out — I&apos;d love to connect.
+            I&apos;m open to opportunities where I can contribute as a full-stack
+            developer. If you&apos;re a recruiter or part of a team building useful
+            web products, feel free to reach out.
           </p>
 
           <a
@@ -139,9 +145,6 @@ export default function Contact() {
             Send Message
             <Send className="h-4 w-4" />
           </button>
-          <p className="text-center font-mono text-xs text-muted/70">
-            Powered by Formspree — goes straight to my inbox.
-          </p>
         </form>
       </div>
     </section>

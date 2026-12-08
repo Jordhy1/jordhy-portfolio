@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Menu, X } from "lucide-react";
+import { Download, Menu, X } from "lucide-react";
 import Link from "next/link";
 import ThemeToggle from "./ThemeToggle";
 
@@ -59,14 +59,14 @@ export default function Navbar() {
         className="absolute inset-x-0 top-0 h-0.5 origin-left bg-accent transition-transform duration-100"
         style={{ transform: `scaleX(${scrollProgress / 100})` }}
       />
-      <nav className="mx-auto flex h-16 max-w-5xl items-center justify-between px-6">
+      <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6">
         {/* Logo */}
         <Link
           href="/"
           className="font-mono text-sm font-bold tracking-tight text-text"
           aria-label="Jordhy.dev home"
         >
-          jordhy<span className="text-accent">.dev</span>
+          jordhy<span className="text-accent-readable">.dev</span>
         </Link>
 
         {/* Desktop menu */}
@@ -80,11 +80,14 @@ export default function Navbar() {
                   <Link
                     href={link.href}
                     className={`rounded-md px-3 py-2 text-sm transition-colors ${
-                      isActive
-                        ? "text-accent"
-                        : "text-muted hover:text-text"
+                      link.href === "/resume"
+                        ? "inline-flex items-center gap-1.5 border border-border2 px-3 py-1.5 font-medium text-text hover:border-accent-readable hover:text-accent-readable"
+                        : isActive
+                          ? "text-accent-readable"
+                          : "text-muted hover:text-text"
                     }`}
                   >
+                    {link.label === "Resume" && <Download aria-hidden="true" className="h-3.5 w-3.5" />}
                     {link.label}
                   </Link>
                 </li>
@@ -114,7 +117,7 @@ export default function Navbar() {
       {/* Mobile menu */}
       {menuOpen && (
         <div id="mobile-navigation" className="border-t border-border bg-bg/95 backdrop-blur-md md:hidden">
-          <ul className="mx-auto flex max-w-5xl flex-col px-6 py-4">
+          <ul className="mx-auto flex max-w-7xl flex-col px-6 py-4">
             {navLinks.map((link) => {
               const sectionId = link.href.replace("/#", "").replace("/", "");
               const isActive = activeSection === sectionId;
@@ -124,11 +127,14 @@ export default function Navbar() {
                     href={link.href}
                     onClick={() => setMenuOpen(false)}
                     className={`block rounded-md px-3 py-3 text-sm transition-colors ${
-                      isActive
-                        ? "text-accent"
-                        : "text-muted hover:text-text"
+                      link.href === "/resume"
+                        ? "inline-flex items-center gap-1.5 border border-border2 px-3 font-medium text-text hover:border-accent-readable hover:text-accent-readable"
+                        : isActive
+                          ? "text-accent-readable"
+                          : "text-muted hover:text-text"
                     }`}
                   >
+                    {link.label === "Resume" && <Download aria-hidden="true" className="h-3.5 w-3.5" />}
                     {link.label}
                   </Link>
                 </li>

@@ -14,14 +14,14 @@ const jbMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Jordhy Rifky Pratama — Web Developer",
+  title: "Jordhy Rifky Pratama — Full-Stack Developer",
   description:
-    "Portfolio pribadi Jordhy Rifky Pratama, Web developer yang sedang mencari kesempatan internship.",
+    "Portfolio pribadi Jordhy Rifky Pratama, Full-Stack Developer yang membangun aplikasi web end-to-end.",
   keywords: ["frontend developer", "portfolio", "internship", "react", "nextjs", "laravel"],
   authors: [{ name: "Jordhy Rifky Pratama" }],
   openGraph: {
-    title: "Jordhy Rifky Pratama — Web Developer",
-    description: "Portfolio pribadi Jordhy Rifky Pratama, Web developer.",
+    title: "Jordhy Rifky Pratama — Full-Stack Developer",
+    description: "Portfolio pribadi Jordhy Rifky Pratama, Full-Stack Developer.",
     type: "website",
     // url: "https://namakamu.vercel.app",
   },

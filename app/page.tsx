@@ -36,13 +36,12 @@ export default function Home() {
 
       {/* Footer */}
       <footer className="border-t border-border">
-        <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-3 px-6 py-8 sm:flex-row">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-6 py-8 sm:flex-row">
           <p className="font-mono text-sm text-muted">
             jordhy<span className="text-accent">.dev</span>
           </p>
           <p className="text-xs text-muted">
-            © {new Date().getFullYear()} Jordhy Rifky Pratama — Built with
-            Next.js &amp; Tailwind CSS
+            © {new Date().getFullYear()} Jordhy Rifky Pratama · Full-Stack Developer
           </p>
         </div>
       </footer>

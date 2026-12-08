@@ -1,24 +1,5 @@
 import { ArrowDown, Mail } from "lucide-react";
-import {
-  FaReact,
-  FaNodeJs,
-  FaGithub,
-  FaFigma,
-} from "react-icons/fa";
-import {
-  SiNextdotjs,
-  SiTypescript,
-  SiJavascript,
-  SiTailwindcss,
-  SiLaravel,
-  SiPhp,
-  SiMysql,
-  SiPrisma,
-  SiSupabase,
-  SiVercel,
-  SiGit,
-} from "react-icons/si";
-import { GithubIcon, InstagramIcon, LinkedinIcon } from "./icons";
+import { GithubIcon, LinkedinIcon } from "./icons";
 
 const socials = [
   {
@@ -32,46 +13,33 @@ const socials = [
     icon: LinkedinIcon,
   },
   {
-    label: "Instagram",
-    href: "https://www.instagram.com/jordhy_0",
-    icon: InstagramIcon,
-  },
-  {
     label: "Email",
     href: "mailto:jordhyrifkypratama17@gmail.com",
     icon: Mail,
   },
 ];
 
-// themeAware = icon uses currentColor so it adapts to light/dark
-const iconConfigs = [
-  { Icon: SiNextdotjs, themeAware: true },
-  { Icon: FaReact, color: "#61DAFB" },
-  { Icon: SiTypescript, color: "#3178C6" },
-  { Icon: SiJavascript, color: "#F7DF1E" },
-  { Icon: SiTailwindcss, color: "#06B6D4" },
-  { Icon: SiLaravel, color: "#FF2D20" },
-  { Icon: SiPhp, color: "#777BB4" },
-  { Icon: SiMysql, color: "#4479A1" },
-  { Icon: SiPrisma, themeAware: true },
-  { Icon: SiSupabase, color: "#3FCF8E" },
-  { Icon: SiVercel, themeAware: true },
-  { Icon: SiGit, color: "#F05032" },
-  { Icon: FaGithub, themeAware: true },
-  { Icon: FaFigma, color: "#F24E1E" },
-  { Icon: FaNodeJs, color: "#339933" },
+const buildCapabilities = [
+  {
+    label: "Web applications",
+    description: "Authentication, roles, database-backed workflows, and deployment.",
+  },
+  {
+    label: "Admin dashboards",
+    description: "Clear interfaces for managing data, users, and daily operations.",
+  },
+  {
+    label: "Responsive interfaces",
+    description: "Maintainable experiences that work across screen sizes.",
+  },
 ];
-
-const ORBIT_COUNT = 3;
-const ORBIT_GAP = 8; // rem between orbits
-const iconsPerOrbit = Math.ceil(iconConfigs.length / ORBIT_COUNT);
 
 export default function Hero() {
   return (
-    <section className="mx-auto mt-24 max-w-6xl px-6">
-      <div className="relative flex min-h-[32rem] items-stretch overflow-hidden rounded-3xl border border-border bg-surface">
+    <section className="mx-auto mt-24 max-w-7xl px-6">
+      <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
         {/* Left — intro */}
-        <div className="relative z-10 flex w-full flex-col justify-center p-8 sm:p-12 lg:w-1/2">
+        <div className="relative z-10 flex w-full flex-col justify-center py-8 sm:py-12">
           {/* Status badge */}
           <div className="mb-6 inline-flex w-fit items-center gap-2 rounded-full border border-border bg-bg px-3 py-1.5">
             <span className="relative flex h-2 w-2">
@@ -79,7 +47,7 @@ export default function Hero() {
               <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
             </span>
             <span className="font-mono text-xs text-muted">
-              Available for internship — 2026
+              Available for freelance &amp; internship
             </span>
           </div>
 
@@ -89,17 +57,15 @@ export default function Hero() {
             Pratama<span className="text-accent">.</span>
           </h1>
 
-          <p className="mt-4 font-mono text-sm text-accent sm:text-base">
-            web developer — frontend &amp; backend
+          <p className="mt-4 font-mono text-sm text-accent-readable sm:text-base">
+            full-stack web developer
           </p>
 
           <p className="mt-5 max-w-md text-sm leading-relaxed text-muted sm:text-base">
-            6th-semester Informatics student building responsive interfaces
-            with{" "}
-            <span className="font-medium text-text">React &amp; Next.js</span>,
-            and{" "}
-            <span className="font-medium text-text">Laravel &amp; PHP</span> on
-            the backend — with clean, maintainable code in mind.
+            I build web applications end to end: responsive interfaces,
+            authentication and roles, database-backed features, and deployment.
+            I use React, Next.js, and Laravel to turn product requirements into
+            maintainable products.
           </p>
 
           {/* CTA */}
@@ -113,14 +79,20 @@ export default function Hero() {
             </a>
             <a
               href="#contact"
-              className="inline-flex items-center gap-2 rounded-lg border border-border2 px-5 py-2.5 text-sm font-semibold text-text transition-colors hover:border-accent hover:text-accent"
+              className="inline-flex items-center gap-2 rounded-lg border border-border2 px-5 py-2.5 text-sm font-semibold text-text transition-colors hover:border-accent-readable hover:text-accent-readable"
             >
               Get in Touch
+            </a>
+            <a
+              href="/resume"
+              className="inline-flex items-center gap-2 rounded-lg px-2.5 py-2.5 text-sm font-semibold text-muted transition-colors hover:text-accent-readable"
+            >
+              View Resume
             </a>
           </div>
 
           {/* Socials */}
-          <div className="mt-8 flex items-center gap-1">
+          <div className="-ml-[0.6875rem] mt-8 flex items-center gap-2">
             {socials.map(({ label, href, icon: Icon }) => (
               <a
                 key={label}
@@ -128,82 +100,35 @@ export default function Hero() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={label}
-                className="flex h-10 w-10 items-center justify-center rounded-lg text-muted transition-colors hover:bg-surface2 hover:text-text"
+                className="flex h-11 w-11 items-center justify-center rounded-lg text-muted transition-all hover:-translate-y-0.5 hover:bg-surface2 hover:text-text focus-visible:outline-2 focus-visible:outline-accent-readable focus-visible:outline-offset-2"
               >
-                <Icon className="h-5 w-5" />
+                <Icon className="h-[1.375rem] w-[1.375rem]" />
               </a>
             ))}
           </div>
         </div>
 
-        {/* Right — orbit animation, cropped at card edge */}
-        <div
-          aria-hidden="true"
-          className="relative hidden w-1/2 lg:block"
-        >
-          <div className="absolute right-0 top-1/2 h-[46rem] w-[46rem] -translate-y-1/2 translate-x-[30%]">
-            {/* Center circle */}
-            <div className="absolute left-1/2 top-1/2 flex h-24 w-24 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-border bg-bg shadow-lg">
-              <FaReact className="h-12 w-12 text-accent" />
-            </div>
-
-            {/* Orbits */}
-            {[...Array(ORBIT_COUNT)].map((_, orbitIdx) => {
-              const size = `${12 + ORBIT_GAP * (orbitIdx + 1)}rem`;
-              const duration = 18 + orbitIdx * 8;
-              const angleStep = (2 * Math.PI) / iconsPerOrbit;
-
-              return (
-                <div
-                  key={orbitIdx}
-                  className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-dotted border-border2"
-                  style={{
-                    width: size,
-                    height: size,
-                    animationName: "orbit-spin",
-                    animationDuration: `${duration}s`,
-                    animationTimingFunction: "linear",
-                    animationIterationCount: "infinite",
-                  }}
-                >
-                  {iconConfigs
-                    .slice(
-                      orbitIdx * iconsPerOrbit,
-                      orbitIdx * iconsPerOrbit + iconsPerOrbit
-                    )
-                    .map((cfg, iconIdx) => {
-                      const angle = iconIdx * angleStep;
-                      const x = 50 + 50 * Math.cos(angle);
-                      const y = 50 + 50 * Math.sin(angle);
-
-                      return (
-                        <div
-                          key={iconIdx}
-                          className="absolute rounded-full border border-border bg-surface p-2 shadow-md"
-                          style={{
-                            left: `${x.toFixed(4)}%`,
-                            top: `${y.toFixed(4)}%`,
-                            translate: "-50% -50%",
-                            animationName: "orbit-spin",
-                            animationDuration: `${duration}s`,
-                            animationTimingFunction: "linear",
-                            animationIterationCount: "infinite",
-                            animationDirection: "reverse",
-                          }}
-                        >
-                          <cfg.Icon
-                            className={`h-6 w-6 ${cfg.themeAware ? "text-text" : ""}`}
-                            style={
-                              cfg.color ? { color: cfg.color } : undefined
-                            }
-                          />
-                        </div>
-                      );
-                    })}
+        {/* Right — capability summary */}
+        <div className="relative flex items-center p-0 lg:p-8">
+          <article className="w-full rounded-2xl border border-border bg-bg p-6 sm:p-7">
+            <p className="font-mono text-xs uppercase tracking-wider text-accent-readable">
+              What I build
+            </p>
+            <h2 className="mt-4 text-2xl font-semibold tracking-tight text-text">
+              From idea to usable product
+            </h2>
+            <div className="mt-5 space-y-5">
+              {buildCapabilities.map((capability, index) => (
+                <div key={capability.label} className="flex gap-4 border-b border-border pb-4 last:border-0 last:pb-0">
+                  <span className="font-mono text-xs text-accent-readable">0{index + 1}</span>
+                  <div>
+                    <h3 className="font-semibold text-text">{capability.label}</h3>
+                    <p className="mt-1 text-sm leading-relaxed text-muted">{capability.description}</p>
+                  </div>
                 </div>
-              );
-            })}
-          </div>
+              ))}
+            </div>
+          </article>
         </div>
       </div>
     </section>

@@ -5,6 +5,7 @@ type Project = {
   type: string;
   title: string;
   desc: string;
+  focus: string;
   tags: string[];
   demo?: string;
   github?: string;
@@ -15,6 +16,7 @@ const projects: Project[] = [
     type: "Web App",
     title: "Sistem Pengaduan Masyarakat Desa Lajer",
     desc: "Web application untuk memudahkan warga Desa Lajer menyampaikan keluhan, aspirasi, dan masukan kepada perangkat desa secara online.",
+    focus: "End-to-end complaint workflow for citizens and village administrators.",
     tags: ["Laravel", "Tailwind CSS", "Laravel Breeze", "MySQL"],
     github: "https://github.com/Jordhy1/pengaduan-desa-lajer",
   },
@@ -22,6 +24,7 @@ const projects: Project[] = [
     type: "Web App",
     title: "Sistem Absensi Organisasi",
     desc: "Aplikasi absensi berbasis QR Code untuk organisasi mahasiswa. Mendukung multi-organisasi dengan role Admin dan Anggota.",
+    focus: "QR attendance flow with multi-organization and role-based access.",
     tags: ["Next.js", "TypeScript", "Prisma", "MySQL", "NextAuth"],
     github: "https://github.com/Jordhy1/absensi-organisasi",
   },
@@ -29,6 +32,7 @@ const projects: Project[] = [
     type: "Dashboard",
     title: "Sistem Peringatan Dini Banjir",
     desc: "Aplikasi berbasis web untuk monitoring dan penyampaian informasi kondisi banjir secara cepat dan efisien.",
+    focus: "Monitoring dashboard and information delivery for flood conditions.",
     tags: ["Next.js", "React", "Supabase", "Tailwind CSS", "Vercel"],
     demo: "https://sistem-peringtan-dini-banjir.vercel.app/",
     github: "https://github.com/Jordhy1/Sistem-peringtan-dini-banjir",
@@ -37,12 +41,12 @@ const projects: Project[] = [
 
 export default function Projects() {
   return (
-    <section id="projects" className="mx-auto max-w-5xl px-6 py-24">
+    <section id="projects" className="mx-auto max-w-7xl px-6 py-24">
       {/* Section header */}
       <div className="fade-up mb-12">
         <p className="font-mono text-sm text-accent">01. Projects</p>
         <h2 className="mt-2 text-3xl font-bold tracking-tight text-text sm:text-4xl">
-          Things I&apos;ve built
+          Selected full-stack projects
         </h2>
       </div>
 
@@ -114,6 +118,9 @@ function ProjectCard({ project }: { project: Project }) {
       </h3>
       <p className="mt-3 flex-1 text-sm leading-relaxed text-muted">
         {project.desc}
+      </p>
+      <p className="mt-4 border-l-2 border-accent pl-3 text-sm leading-relaxed text-text">
+        {project.focus}
       </p>
 
       {/* Tags */}

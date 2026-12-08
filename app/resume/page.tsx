@@ -54,7 +54,7 @@ export default function ResumePage() {
   }, []);
 
   return (
-    <div className="mx-auto max-w-5xl px-6 pb-24 pt-32">
+    <div className="mx-auto max-w-7xl px-6 pb-24 pt-32">
       {/* Header */}
       <div className="fade-up mb-16">
         <p className="font-mono text-sm text-accent">Resume</p>

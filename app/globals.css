@@ -21,13 +21,13 @@
 }
 
 .dark {
-  --bg: #141210;
-  --surface: #1c1917;
-  --surface2: #262119;
-  --border: #2e2820;
-  --border2: #3a3226;
-  --text: #f5f0e8;
-  --muted: #a8a29e;
+  --bg: #000000;
+  --surface: #111111;
+  --surface2: #1a1a1a;
+  --border: #262626;
+  --border2: #333333;
+  --text: #fafafa;
+  --muted: #a3a3a3;
   --accent: #4ade80;
   --accent-readable: #4ade80;
   --accent2: #fb923c;

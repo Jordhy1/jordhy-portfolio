@@ -18,7 +18,6 @@
         "name": "next"
       }
     ],
-    "baseUrl": ".",        // ← tambah baris ini
     "paths": {
       "@/*": ["./*"]
     }

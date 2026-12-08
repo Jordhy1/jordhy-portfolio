@@ -14,7 +14,7 @@ export default function About() {
 
       <div className="mt-10 grid gap-10 lg:grid-cols-5 lg:gap-14">
         <Reveal className="lg:col-span-3">
-          <div className="flex h-full flex-col justify-between gap-5 text-sm leading-relaxed text-muted sm:text-base">
+          <div className="flex flex-col gap-4 text-base leading-relaxed text-muted lg:text-lg [&>p]:m-0">
             <p>
               Saya mahasiswa D4 Sistem Informasi Kota Cerdas di Politeknik
               Indramayu. Perjalanan ke programming tidak dimulai dari kelas atau
@@ -43,7 +43,7 @@ export default function About() {
             <p className="text-sm font-semibold text-accent2">
               Data lapangan
             </p>
-            <dl className="mt-4 space-y-4">
+            <dl className="mt-4 space-y-3">
               {[
                 ["Basis", "Indramayu, Jawa Barat"],
                 ["Pendidikan", "D4 Sistem Informasi Kota Cerdas — Politeknik Indramayu, 2023 — sekarang"],
@@ -51,7 +51,7 @@ export default function About() {
                 ["Fokus", "Full-stack web — React/Next.js; mobile Flutter"],
                 ["Status", "Terbuka untuk junior role & freelance"],
               ].map(([term, value]) => (
-                <div key={term} className="border-b border-border pb-3 last:border-0 last:pb-0">
+                <div key={term} className="border-b border-border pb-2.5 last:border-0 last:pb-0">
                   <dt className="text-sm font-semibold text-muted">{term}</dt>
                   <dd className="mt-1 text-sm leading-relaxed text-text">{value}</dd>
                 </div>

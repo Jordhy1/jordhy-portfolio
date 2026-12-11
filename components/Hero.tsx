@@ -22,16 +22,13 @@ const socials = [
 
 export default function Hero() {
   return (
-    <section className="mx-auto mt-20 max-w-7xl px-6 sm:mt-24">
-      <div className="grid gap-6 lg:grid-cols-[1.25fr_1fr] lg:items-center lg:gap-8">
+    <section className="hero-enter mx-auto mt-20 max-w-7xl px-6 sm:mt-24">
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-[1.25fr_1fr] lg:items-center lg:gap-8">
         {/* Left: intro */}
-        <div className="relative z-10 flex w-full flex-col justify-center py-4 sm:py-8">
+        <div className="relative z-10 flex w-full min-w-0 flex-col justify-center py-4 sm:py-8">
           {/* Logbook label */}
           <div className="mb-6 inline-flex w-fit items-center gap-2 rounded-full border border-border bg-surface px-3 py-1.5">
-            <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-60" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
-            </span>
+            <span aria-hidden="true" className="h-2 w-2 rounded-full bg-accent" />
             <span className="text-sm text-muted">
               Logbook magang · <span className="hidden sm:inline">PT Beone Optima Solusi · </span>1 Jul s.d. 12 Des 2026
             </span>
@@ -95,7 +92,7 @@ export default function Hero() {
         </div>
 
         {/* Right: foto dokumentasi lapangan */}
-        <div className="relative order-first flex items-center justify-start p-0 lg:order-none lg:justify-center lg:p-8">
+        <div className="relative order-first flex items-center justify-start p-0 sm:justify-center lg:order-none lg:justify-center lg:p-8">
           <figure className="relative w-full max-w-[11rem] sm:max-w-xs lg:max-w-sm">
             <div className="mb-2 flex items-center justify-between text-xs text-muted">
               <span>Tangerang</span>
@@ -116,7 +113,7 @@ export default function Hero() {
             </div>
             <figcaption className="mt-2 flex items-center justify-between text-xs text-muted">
               <span>Foto 01<span className="hidden sm:inline">: Jordhy Rifky Pratama</span></span>
-              <span className="hidden sm:inline">Ekspedisi 2026</span>
+              <span className="hidden sm:inline">Tahun 2026</span>
             </figcaption>
           </figure>
         </div>

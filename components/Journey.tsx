@@ -7,14 +7,14 @@ export default function Journey() {
     <section id="perjalanan" className="mx-auto mt-28 max-w-7xl px-6 sm:mt-36">
       <Reveal>
         <p className="text-sm font-semibold text-accent-readable">
-          Bab 02: Perjalanan magang
+          Bab 02: Linimasa magang
         </p>
         <h2 className="mt-3 max-w-2xl font-serif text-3xl font-semibold tracking-tight text-text sm:text-5xl">
-          23 minggu, lima fase, satu rute.
+          Linimasa 23 minggu
         </h2>
         <p className="mt-4 max-w-xl text-sm leading-relaxed text-muted sm:text-base">
-          Diringkas dari catatan bulanan yang memang saya tulis selama magang,
-          bukan diceritakan ulang belakangan. Termasuk bagian yang gagal.
+          Linimasa ini merangkum catatan bulanan yang saya tulis selama magang,
+          termasuk bagian yang gagal.
         </p>
       </Reveal>
 
@@ -34,7 +34,7 @@ export default function Journey() {
           />
           <div className="lg:mx-auto lg:w-fit lg:text-center">
             <p className="relative z-10 inline-block bg-bg px-2 text-sm font-semibold text-accent2">
-              Titik berangkat: 01 Jul 2026 · Indramayu → Tangerang
+              Awal magang: 01 Jul 2026 · Indramayu ke Tangerang
             </p>
           </div>
         </div>
@@ -43,40 +43,41 @@ export default function Journey() {
         <div className="space-y-14">
           {journalWaypoints.map((wp, i) => {
             const left = i % 2 === 0;
+            const featured = wp.month === "Oktober";
+            const cardClassName = featured
+              ? "rounded-2xl border border-border border-l-2 border-l-accent bg-surface p-5 sm:p-7"
+              : "border-t border-border py-5 sm:py-6";
             return (
-              <Reveal key={wp.month}>
-                <div className="relative pl-10 lg:grid lg:grid-cols-2 lg:gap-16 lg:pl-0">
-                  {/* waypoint marker */}
-                  <span
-                    aria-hidden="true"
-                    className="absolute left-[0.4375rem] top-1.5 h-2.5 w-2.5 rotate-45 border-2 border-accent2 bg-bg lg:left-1/2 lg:-translate-x-1/2"
-                  />
-                  <div className={left ? "" : "lg:col-start-2"}>
-                    <div className="rounded-2xl border border-border bg-surface p-5 sm:p-6">
-                      <div className="flex flex-wrap items-baseline justify-between gap-2">
-                        <p className="text-sm font-semibold text-accent2">
-                          {wp.month} · {wp.period}
-                        </p>
-                        <p className="text-sm font-semibold text-muted">
-                          Fase: {wp.phase}
-                        </p>
-                      </div>
-                      <h3 className="mt-3 font-serif text-xl font-semibold tracking-tight text-text sm:text-2xl">
-                        {wp.title}
-                      </h3>
-                      <p className="mt-3 text-sm leading-relaxed text-muted">{wp.story}</p>
-                      <ul className="mt-4 space-y-2 border-t border-border pt-4">
-                        {wp.highlights.map((h) => (
-                          <li key={h} className="text-sm leading-relaxed text-muted">
-                            <span aria-hidden="true" className="mr-2.5 inline-block h-1 w-1 rotate-45 bg-accent2 align-middle" />
-                            {h}
-                          </li>
-                        ))}
-                      </ul>
+              <div key={wp.month} className="relative pl-10 lg:grid lg:grid-cols-2 lg:gap-16 lg:pl-0">
+                {/* waypoint marker */}
+                <span
+                  aria-hidden="true"
+                  className="absolute left-[0.4375rem] top-1.5 h-2.5 w-2.5 rotate-45 border-2 border-accent2 bg-bg lg:left-1/2 lg:-translate-x-1/2"
+                />
+                <div className={left ? "" : "lg:col-start-2"}>
+                  <div className={cardClassName}>
+                    <div className="flex flex-wrap items-baseline justify-between gap-2">
+                      <p className="text-sm font-semibold text-accent2">
+                        {wp.month} · {wp.period}
+                      </p>
+                      <p className="text-sm font-semibold text-muted">
+                        Fase: {wp.phase}
+                      </p>
                     </div>
+                    <h3 className="mt-3 font-serif text-xl font-semibold tracking-tight text-text sm:text-2xl">
+                      {wp.title}
+                    </h3>
+                    <p className="mt-3 text-sm leading-relaxed text-muted">{wp.story}</p>
+                    <ul className="mt-4 space-y-2 border-t border-border pt-4">
+                      {wp.highlights.map((h) => (
+                        <li key={h} className="text-sm leading-relaxed text-muted">
+                          {h}
+                        </li>
+                      ))}
+                    </ul>
                   </div>
                 </div>
-              </Reveal>
+              </div>
             );
           })}
         </div>
@@ -89,7 +90,7 @@ export default function Journey() {
           />
           <div className="lg:mx-auto lg:w-fit lg:text-center">
             <p className="relative z-10 inline-block bg-bg px-2 text-sm font-semibold text-accent2">
-              Tiba: 12 Des 2026 · 23 minggu kemudian
+              Akhir magang: 12 Des 2026 · 23 minggu
             </p>
           </div>
         </div>

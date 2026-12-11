@@ -13,20 +13,19 @@ export default function About() {
       </Reveal>
 
       <div className="mt-10 grid gap-10 lg:grid-cols-5 lg:gap-14">
-        <Reveal className="lg:col-span-3">
+        <div className="lg:col-span-3">
           <div className="flex flex-col gap-4 text-base leading-relaxed text-muted lg:text-lg [&>p]:m-0">
             <p>
               Saya mahasiswa D4 Sistem Informasi Kota Cerdas di Politeknik
-              Indramayu. Perjalanan ke programming tidak dimulai dari kelas atau
-              bootcamp, tapi dari SMA, saat saya butuh cara menghitung profit
-              trading di game Growtopia dan memutuskan membangun websitenya
-              sendiri. Dari situ saya belajar web development secara mandiri.
+              Indramayu. Saya mulai belajar programming secara mandiri saat SMA.
+              Saat membutuhkan cara menghitung profit trading game Growtopia,
+              saya membuat situs kalkulatornya sendiri.
             </p>
             <p>
-              Polanya tidak pernah berubah sejak itu: butuh sesuatu, bangun
-              sendiri, belajar dari kegagalannya. Sistem pengaduan desa,
-              absensi organisasi, peringatan dini banjir. Semuanya lahir dari
-              kebutuhan nyata di sekitar saya, jauh sebelum magang dimulai.
+              Sejak itu, saya membuat alat saat membutuhkannya dan belajar dari
+              prosesnya. Sebelum magang, saya membangun sistem pengaduan desa,
+              absensi organisasi, dan peringatan dini banjir untuk kebutuhan di
+              sekitar saya.
             </p>
             <p>
               Magang di PT Beone Optima Solusi adalah pertama kalinya saya
@@ -36,12 +35,12 @@ export default function About() {
               menulis kode lebih dari bertahun-tahun belajar sendiri.
             </p>
           </div>
-        </Reveal>
+        </div>
 
-        <Reveal className="lg:col-span-2">
+        <div className="lg:col-span-2">
           <aside className="h-full rounded-2xl border border-border bg-surface p-5 sm:p-6">
             <p className="text-sm font-semibold text-accent2">
-              Data lapangan
+              Ringkasan
             </p>
             <dl className="mt-4 space-y-3">
               {[
@@ -58,7 +57,7 @@ export default function About() {
               ))}
             </dl>
           </aside>
-        </Reveal>
+        </div>
       </div>
     </section>
   );

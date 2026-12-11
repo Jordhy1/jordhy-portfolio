@@ -1,6 +1,6 @@
 # Portfolio: Jordhy Rifky Pratama
 
-Logbook ekspedisi magang: 23 minggu di PT Beone Optima Solusi (Jul s.d. Des 2026),
+Logbook magang: 23 minggu di PT Beone Optima Solusi (Jul s.d. Des 2026),
 membangun dua sistem production: platform psikotes online (PsikoTest) dan
 aplikasi shared inbox WhatsApp (ChatXpress).
 
@@ -32,7 +32,6 @@ Konten yang belum final ditandai `[ISI: ...]`. Cari marker itu sebelum deploy.
 | `public/projects/chatxpress-login.png` | Screenshot environment MOCK dari sistem panduan pengguna ChatXpress yang dibuat sendiri. Tidak memuat data pengguna/internal | Dipakai dengan batasan: hanya layar non-admin, data palsu |
 | Font Fraunces | Google Fonts (via next/font) | OFL |
 | Font Plus Jakarta Sans | Google Fonts (via next/font) | OFL, buatan Indonesia dan juga dipakai di PsikoTest |
-| Font JetBrains Mono | Google Fonts (via next/font) | OFL |
 | Ikon | lucide-react | ISC |
 
 ## Batasan kerahasiaan
@@ -44,4 +43,4 @@ diabstraksikan dari detail teknis internal produk.
 ## Teknis
 
 Next.js 16 + Tailwind CSS v4. Mode gelap/terang, prefers-reduced-motion
-dihormati, target Lighthouse Performance + Accessibility 90+.
+dihormati, target Lighthouse Performance 90+ dan Accessibility 95+.

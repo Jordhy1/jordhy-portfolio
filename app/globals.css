@@ -18,7 +18,7 @@
   --accent-readable: #2f6b4a;
   --accent2: #2f6b4a;
   --accent-soft: rgba(47, 107, 74, 0.1);
-  --highlight: #fde68a;
+  --highlight: rgba(47, 107, 74, 0.14);
 }
 
 .dark {
@@ -33,7 +33,7 @@
   --accent-readable: #8fd3a4;
   --accent2: #8fd3a4;
   --accent-soft: rgba(143, 211, 164, 0.12);
-  --highlight: rgba(143, 211, 164, 0.3);
+  --highlight: rgba(143, 211, 164, 0.2);
 }
 
 @theme inline {
@@ -51,7 +51,6 @@
   --color-highlight: var(--highlight);
   --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
   --font-serif: var(--font-fraunces), Georgia, serif;
-  --font-mono: var(--font-jbmono), ui-monospace, monospace;
 }
 
 /* ─── Base ───────────────────────────────────────────────── */
@@ -121,6 +120,22 @@ body {
   transform: translateY(0);
 }
 
+.hero-enter {
+  animation: hero-enter 0.65s ease both;
+}
+
+@keyframes hero-enter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -130,6 +145,10 @@ body {
     opacity: 1;
     transform: none;
     transition: none;
+  }
+
+  .hero-enter {
+    animation: none;
   }
 
   *,
@@ -143,7 +162,8 @@ body {
 
 /* ─── Stabilo ────────────────────────────────────────────── */
 .marker {
-  background-image: linear-gradient(transparent 58%, var(--highlight) 58%);
+  background-color: var(--highlight);
+  border-radius: 0.15em;
   padding: 0 0.12em;
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;

@@ -21,9 +21,8 @@ export default function Home() {
       <footer className="border-t border-border">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-6 py-8 sm:flex-row sm:flex-wrap">
           <p className="text-sm text-muted">
-            jordhy<span className="text-accent">.dev</span>
+            <span className="font-serif font-semibold text-text">JRP</span>
           </p>
-          <p className="text-xs text-muted">6.23°LS, 106.67°BT</p>
           <p className="text-xs text-muted">
             © {new Date().getFullYear()} Jordhy Rifky Pratama · Full-Stack Developer
           </p>

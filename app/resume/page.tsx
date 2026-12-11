@@ -51,7 +51,7 @@ function Timeline({ entries, label }: { entries: Entry[]; label: string }) {
       </h2>
       <div className="relative mt-6 space-y-8 border-l-2 border-border pl-8">
         {entries.map((entry) => (
-          <Reveal key={entry.title}>
+          <div key={entry.title}>
             <div className="relative">
               <span className="absolute -left-[41px] top-1.5 flex h-5 w-5 items-center justify-center rounded-full border-2 border-accent bg-bg">
                 <span className="h-1.5 w-1.5 rounded-full bg-accent" />
@@ -73,14 +73,13 @@ function Timeline({ entries, label }: { entries: Entry[]; label: string }) {
                 <ul className="mt-5 space-y-2 border-t border-border pt-5">
                   {entry.points.map((point) => (
                     <li key={point} className="text-sm leading-relaxed text-muted">
-                      <span className="mr-2.5 inline-block h-1 w-1 rotate-45 bg-accent2 align-middle" />
                       {point}
                     </li>
                   ))}
                 </ul>
               </article>
             </div>
-          </Reveal>
+          </div>
         ))}
       </div>
     </>

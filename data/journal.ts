@@ -12,7 +12,7 @@ export const journalWaypoints: JournalWaypoint[] = [
     month: "Juli",
     period: "W1 sampai W4",
     phase: "Fondasi",
-    title: "Dari nol, langsung ke sistem nyata",
+    title: "Membangun PsikoTest",
     story:
       "Minggu-minggu pertama langsung membangun PsikoTest dari nol: autentikasi, CRUD, bank soal, sampai exam engine. Di sinilah kegagalan pertama tercatat. Logika yang saya tulis berdasarkan asumsi ternyata salah dan harus diriset ulang dari referensi resminya.",
     highlights: [
@@ -25,10 +25,10 @@ export const journalWaypoints: JournalWaypoint[] = [
   {
     month: "Agustus",
     period: "W5 sampai W9",
-    phase: "Dua dunia",
-    title: "Dilempar ke teritori asing",
+    phase: "Mulai Flutter dari nol",
+    title: "Mulai Flutter dari nol",
     story:
-      "Pertengahan bulan, pekerjaan bercabang dua. Selain mengamankan sistem web yang sudah berjalan, saya ditugaskan membangun aplikasi mobile tanpa pernah menulis Flutter sebelumnya. Di sinilah teritori kedua ekspedisi dimulai.",
+      "Pertengahan Agustus, saya melanjutkan perawatan sistem web sambil mulai membangun aplikasi mobile. Saat itu saya belum pernah menulis Flutter sebelumnya.",
     highlights: [
       "Penguatan keamanan sistem setelah review",
       "Flutter dari nol dalam hitungan hari",
@@ -39,9 +39,9 @@ export const journalWaypoints: JournalWaypoint[] = [
     month: "September",
     period: "W10 sampai W13",
     phase: "Disiplin",
-    title: "Dari yang penting jalan ke engineering profesional",
+    title: "Testing otomatis dan quality gate",
     story:
-      "Bulan perubahan cara berpikir: testing otomatis, quality gate di CI, audit log, enkripsi. Kode yang dulu cukup asal jalan sekarang harus membuktikan dirinya benar setiap saat.",
+      "Saya mulai menggunakan testing otomatis, quality gate di CI, audit log, dan enkripsi. Perubahan kode diperiksa sebelum digabung.",
     highlights: [
       "Testing otomatis end-to-end",
       "Quality gate di CI: lint, typecheck, test wajib hijau",
@@ -51,8 +51,8 @@ export const journalWaypoints: JournalWaypoint[] = [
   {
     month: "Oktober",
     period: "W14 sampai W18",
-    phase: "Insiden & skala",
-    title: "Bulan paling menegangkan",
+    phase: "Insiden dan skala",
+    title: "Insiden dan skala",
     story:
       "Bug production ditemukan karena konfigurasi environment yang salah membuat fitur menunjuk ke arah yang keliru. Di bulan yang sama, ada patch keamanan framework, persiapan menghadapi beban pengguna serentak, dan penambahan test besar-besaran.",
     highlights: [
@@ -65,10 +65,10 @@ export const journalWaypoints: JournalWaypoint[] = [
   {
     month: "November",
     period: "W19 sampai W23",
-    phase: "Kraftsman",
-    title: "Merawat seperti pemilik",
+    phase: "Perawatan",
+    title: "Perawatan aplikasi mobile",
     story:
-      "Fase pematangan: rebrand lengkap aplikasi mobile, fitur yang terasa seperti produk sungguhan, dan audit bug berulang. Pola kesalahan yang sama dikelompokkan supaya tidak kambuh lagi.",
+      "Saya menyelesaikan rebrand aplikasi mobile, membangun fitur pesan suara, dan memeriksa bug yang berulang. Pola kesalahan yang sama saya kelompokkan supaya bisa ditangani lebih awal.",
     highlights: [
       "Rebrand ChatXpress: nama, logo, maskot",
       "Pesan suara ala WhatsApp",

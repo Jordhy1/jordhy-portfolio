@@ -7,7 +7,7 @@ import ThemeToggle from "./ThemeToggle";
 
 const navLinks = [
   { href: "/#proyek-magang", label: "Proyek" },
-  { href: "/#perjalanan", label: "Perjalanan" },
+  { href: "/#perjalanan", label: "Linimasa" },
   { href: "/#tentang", label: "Tentang" },
   { href: "/resume", label: "Resume" },
   { href: "/#contact", label: "Kontak" },
@@ -51,7 +51,7 @@ export default function Navbar() {
     <header
       className={`fixed inset-x-0 top-0 z-50 border-b transition-colors duration-300 ${
         scrolled
-          ? "border-border bg-bg/80 backdrop-blur-md"
+          ? "border-border bg-bg/95"
           : "border-transparent bg-transparent"
       }`}
     >
@@ -65,9 +65,10 @@ export default function Navbar() {
         <Link
           href="/"
           className="font-serif text-lg font-semibold tracking-tight text-text"
-          aria-label="Jordhy.dev, ke beranda"
+          aria-label="JRP, Jordhy Rifky Pratama, ke beranda"
         >
-          jordhy<span className="text-accent-readable">.dev</span>
+          <span className="md:hidden">JRP</span>
+          <span className="hidden md:inline">Jordhy Rifky Pratama</span>
         </Link>
 
         {/* Desktop menu */}
@@ -117,7 +118,7 @@ export default function Navbar() {
 
       {/* Mobile menu */}
       {menuOpen && (
-        <div id="mobile-navigation" className="border-t border-border bg-bg/95 backdrop-blur-md md:hidden">
+        <div id="mobile-navigation" className="border-t border-border bg-bg md:hidden">
           <ul className="mx-auto flex max-w-7xl flex-col px-6 py-4">
             {navLinks.map((link) => {
               const sectionId = link.href.replace("/#", "").replace("/", "");

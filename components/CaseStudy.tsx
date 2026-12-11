@@ -41,7 +41,7 @@ function VisualFrame({ visual, title }: { visual: CaseStudyType["visual"]; title
           <span className="h-2.5 w-2.5 rounded-full bg-border2" />
           <span className="h-2.5 w-2.5 rounded-full bg-border2" />
           <span className="ml-3 text-xs text-muted">
-            {title.toLowerCase()}.local (environment lokal)
+            {title} · environment lokal
           </span>
         </div>
         <div className="relative aspect-[16/10] bg-surface2">
@@ -76,7 +76,7 @@ function WaypointDivider() {
     <div aria-hidden="true" className="my-16 flex items-center gap-4 sm:my-20">
       <span className="h-px flex-1 bg-border" />
       <span className="h-2 w-2 rotate-45 border border-accent2" />
-      <span className="text-xsst text-muted">· · ·</span>
+      <span className="text-xs text-muted">· · ·</span>
       <span className="h-2 w-2 rotate-45 border border-accent2" />
       <span className="h-px flex-1 bg-border" />
     </div>
@@ -114,7 +114,7 @@ function Entry({ project, flip }: { project: CaseStudyType; flip: boolean }) {
       {/* content */}
       <div className={flip ? "lg:order-1" : ""}>
         <p className="text-sm font-semibold text-accent2">
-          {project.teritori}, {project.period}
+          {project.type}, {project.period}
         </p>
         <h3 className="mt-3 font-serif text-3xl font-semibold tracking-tight text-text sm:text-4xl">
           {project.title}
@@ -196,12 +196,12 @@ export default function CaseStudy() {
           Bab 01: Proyek selama magang
         </p>
         <h2 className="mt-3 max-w-2xl font-serif text-3xl font-semibold tracking-tight text-text sm:text-5xl">
-          Dua sistem production, dua dunia berbeda.
+          Proyek magang
         </h2>
         <p className="mt-4 max-w-xl text-sm leading-relaxed text-muted sm:text-base">
-          Keduanya dibangun untuk dipakai orang sungguhan, bukan untuk portofolio.
-          Yang bisa saya tunjukkan di sini dibatasi aturan kerahasiaan perusahaan,
-          jadi yang saya tunjukkan adalah cara berpikirnya, bukan cuma tampilannya.
+          Kedua proyek ini digunakan dalam pekerjaan nyata. Aturan kerahasiaan
+          perusahaan membatasi detail yang bisa saya tampilkan. Saya menjelaskan
+          peran, alur, dan pelajaran sesuai batasan tersebut.
         </p>
       </Reveal>
 
@@ -209,9 +209,7 @@ export default function CaseStudy() {
         {internshipProjects.map((project, i) => (
           <div key={project.slug}>
             {i > 0 && <WaypointDivider />}
-            <Reveal>
-              <Entry project={project} flip={i % 2 === 1} />
-            </Reveal>
+            <Entry project={project} flip={i % 2 === 1} />
           </div>
         ))}
       </div>

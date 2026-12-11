@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Fraunces, Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
+import { Fraunces, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 
@@ -13,22 +13,34 @@ const jakarta = Plus_Jakarta_Sans({
   variable: "--font-jakarta",
 });
 
-const jbMono = JetBrains_Mono({
-  subsets: ["latin"],
-  variable: "--font-jbmono",
-});
+const portfolioDescription =
+  "Portfolio Jordhy Rifky Pratama, full-stack developer. Catatan magang 23 minggu dan proyek web serta aplikasi mobile.";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://jordhy-portfolio.vercel.app"),
   title: "Jordhy Rifky Pratama, Full-Stack Developer",
-  description:
-    "Logbook ekspedisi magang Jordhy Rifky Pratama. 23 minggu membangun sistem production: platform psikotes online dan aplikasi shared inbox WhatsApp.",
-  keywords: ["frontend developer", "portfolio", "internship", "react", "nextjs", "laravel"],
+  description: portfolioDescription,
+  keywords: ["full-stack developer", "portfolio", "internship", "react", "nextjs", "laravel"],
   authors: [{ name: "Jordhy Rifky Pratama" }],
   openGraph: {
     title: "Jordhy Rifky Pratama, Full-Stack Developer",
-    description: "Portfolio pribadi Jordhy Rifky Pratama, Full-Stack Developer.",
+    description: portfolioDescription,
     type: "website",
-    // url: "https://namakamu.vercel.app",
+    url: "https://jordhy-portfolio.vercel.app",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Jordhy Rifky Pratama, full-stack developer, dengan tampilan PsikoTest",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Jordhy Rifky Pratama, Full-Stack Developer",
+    description: portfolioDescription,
+    images: ["/og-image.png"],
   },
 };
 
@@ -53,7 +65,7 @@ export default function RootLayout({
     <html
       lang="id"
       suppressHydrationWarning
-      className={`${fraunces.variable} ${jakarta.variable} ${jbMono.variable}`}
+      className={`${fraunces.variable} ${jakarta.variable}`}
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
